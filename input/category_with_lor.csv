@@ -1,0 +1,508 @@
+c_id,p_id,LORCategory,Category,l1_category,l2_category
+1001,1,Operations,Community Relations,Social,Public Opposition
+1002,2,Planning,Technical,Technical,Technology Adoption
+1003,3,Environmental,Economic Impact,Financial,Funding
+1004,4,Competitors,Design and Engineering,Technical,Design and Engineering
+1005,5,Operations,Community Relations,Political,Land Acquisition
+1006,6,Stakeholder Management,Market Conditions,Economic,Market Demand
+1007,7,Procurement,Financial,Financial,Funding
+1008,8,Finance,Environmental,Environmental,Environmental Impact
+1009,9,Technology,Community Relations,Political,Regulatory Changes
+1010,10,Technology,Infrastructure Integration,Technical,Structural
+1011,11,Operations,Political,Political,Regulatory Changes
+1012,12,Legal,Market Conditions,Strategic,Technology Adoption
+1013,13,Environmental,Health & Safety,Health & Safety,Permits and Approvals
+1014,14,Stakeholder Management,Community Relations,Social,Public Opposition
+1015,15,Human Resources,Health & Safety,Health & Safety,Permits and Approvals
+1016,16,Finance,Health & Safety,Health & Safety,Permits and Approvals
+1017,17,Technology,Environmental,Environmental,Environmental Impact
+1018,18,Competitors,Environmental,Environmental,Environmental Impact
+1019,19,Health & Safety,Health & Safety,Health & Safety,Permits and Approvals
+1020,20,Construction,Technical,Technical,Geotechnical
+1021,21,Planning,Legal Compliance,Compliance,Permits and Approvals
+1022,22,Procurement,Economic Impact,Economic,Market Demand
+1023,23,Design,Financial,Financial,Cost Overruns
+1024,24,Construction,Health & Safety,Health & Safety,Permits and Approvals
+1025,25,Security,Regulatory,Compliance,Permits and Approvals
+1026,26,Operations,Economic Impact,Economic,Market Demand
+1027,27,Planning,Economic Impact,Economic,Market Demand
+1028,28,Finance,Economic Impact,Strategic,Scope Creep
+1029,29,Technology,Economic Impact,Economic,Market Demand
+1030,30,Human Resources,Community Relations,Social,Public Opposition
+1031,31,Planning,Operational,Operational,Maintenance & Longevity
+1032,32,Finance,Community Relations,Social,Public Opposition
+1033,33,Environmental,Environmental,Environmental,Environmental Impact
+1034,34,Human Resources,Operational,Technical,Design and Engineering
+1035,35,Finance,Market Conditions,Economic,Funding
+1036,36,Legal,Community Relations,Social,Public Opposition
+1037,37,Competitors,Regulatory,Compliance,Regulatory Changes
+1038,38,Construction,Environmental,Environmental,Environmental Impact
+1039,39,Health & Safety,Operational,Operational,Site Conditions
+1040,40,Finance,Operational,Operational,Resource Availability
+1041,41,Construction,Environmental,Environmental,Environmental Impact
+1042,42,Health & Safety,Health & Safety,Health & Safety,Industrial Relations
+1043,43,Health & Safety,Health & Safety,Health & Safety,Permits and Approvals
+1044,44,Stakeholder Management,Market Conditions,Strategic,Competitors
+1045,45,Finance,Community Relations,Social,Public Opposition
+1046,46,Environmental,Market Conditions,Strategic,Scope Creep
+1047,47,Technology,Economic Impact,Strategic,Market Demand
+1048,48,Legal,Political,Political,Public Opposition
+1049,49,Stakeholder Management,Community Relations,Social,Public Opposition
+1050,50,Construction,Community Relations,Political,Regulatory Changes
+1051,51,Technology,Procurement,Operational,Maintenance & Longevity
+1052,52,Technology,Infrastructure Integration,Strategic,Scope Creep
+1053,53,Security,Health & Safety,Operational,Project Schedule
+1054,54,Legal,Economic Impact,Financial,Funding
+1055,55,Procurement,Operational,Technical,Geotechnical
+1056,56,Finance,Regulatory,Compliance,Regulatory Changes
+1057,57,Environmental,Community Relations,Social,Public Opposition
+1058,58,Design,Regulatory,Compliance,Regulatory Changes
+1059,59,Health & Safety,Economic Impact,Strategic,Competitors
+1060,60,Environmental,Operational,Technical,Geotechnical
+1061,61,Finance,Community Relations,Political,Regulatory Changes
+1062,62,Operations,Procurement,Operational,Site Conditions
+1063,63,Competitors,Environmental,Environmental,Environmental Impact
+1064,64,Procurement,Environmental,Environmental,Environmental Impact
+1065,65,Finance,Regulatory,Political,Regulatory Changes
+1066,66,Competitors,Financial,Economic,Funding
+1067,67,Competitors,Operational,Technical,Software/System Integration
+1068,68,Design,Operational,Operational,Project Schedule
+1069,69,Human Resources,Market Conditions,Economic,Market Demand
+1070,70,Environmental,Community Relations,Social,Public Opposition
+1071,71,Health & Safety,Community Relations,Political,Regulatory Changes
+1072,72,Security,Operational,Operational,Resource Availability
+1073,73,Competitors,Legal Compliance,Compliance,Permits and Approvals
+1074,74,Technology,Financial,Financial,Funding
+1075,75,Finance,Health & Safety,Health & Safety,Industrial Relations
+1076,76,Construction,Community Relations,Social,Public Opposition
+1077,77,Competitors,Economic Impact,Strategic,Competitors
+1078,78,Procurement,Community Relations,Social,Public Opposition
+1079,79,Stakeholder Management,Economic Impact,Economic,Market Demand
+1080,80,Design,Regulatory,Political,Land Acquisition
+1081,81,Human Resources,Community Relations,Social,Public Opposition
+1082,82,Competitors,Financial,Economic,Funding
+1083,83,Finance,Environmental,Environmental,Environmental Impact
+1084,84,Legal,Market Conditions,Strategic,Market Demand
+1085,85,Human Resources,Legal Compliance,Compliance,Regulatory Changes
+1086,86,Legal,Economic Impact,Economic,Funding
+1087,87,Legal,Environmental,Environmental,Environmental Impact
+1088,88,Design,Infrastructure Integration,Strategic,Competitors
+1089,89,Health & Safety,Operational,Operational,Contractor Performance
+1090,90,Operations,Infrastructure Integration,Strategic,Competitors
+1091,91,Operations,Procurement,Financial,Cost Overruns
+1092,92,Technology,Economic Impact,Economic,Funding
+1093,93,Finance,Regulatory,Political,Land Acquisition
+1094,94,Planning,Economic Impact,Financial,Cost Overruns
+1095,95,Procurement,Infrastructure Integration,Strategic,Market Demand
+1096,96,Design,Environmental,Environmental,Environmental Impact
+1097,97,Health & Safety,Environmental,Environmental,Environmental Impact
+1098,98,Competitors,Community Relations,Social,Public Opposition
+1099,99,Environmental,Financial,Financial,Cost Overruns
+1100,100,Environmental,Environmental,Environmental,Environmental Impact
+1101,101,Operations,Market Conditions,Economic,Funding
+1102,102,Technology,Market Conditions,Economic,Funding
+1103,103,Stakeholder Management,Community Relations,Social,Public Opposition
+1104,104,Finance,Financial,Economic,Funding
+1105,105,Operations,Community Relations,Social,Public Opposition
+1106,106,Operations,Economic Impact,Economic,Funding
+1107,107,Construction,Market Conditions,Economic,Market Demand
+1108,108,Procurement,Infrastructure Integration,Technical,Technology Adoption
+1109,109,Environmental,Market Conditions,Strategic,Scope Creep
+1110,110,Competitors,Health & Safety,Operational,Supply Chain Disruptions
+1111,111,Finance,Infrastructure Integration,Technical,Structural
+1112,112,Human Resources,Market Conditions,Economic,Funding
+1113,113,Legal,Regulatory,Political,Land Acquisition
+1114,114,Security,Regulatory,Compliance,Permits and Approvals
+1115,115,Legal,Market Conditions,Economic,Funding
+1116,116,Technology,Community Relations,Political,Land Acquisition
+1117,117,Security,Economic Impact,Strategic,Scope Creep
+1118,118,Operations,Market Conditions,Economic,Market Demand
+1119,119,Competitors,Community Relations,Political,Regulatory Changes
+1120,120,Technology,Environmental,Environmental,Environmental Impact
+1121,121,Health & Safety,Legal Compliance,Compliance,Permits and Approvals
+1122,122,Procurement,Environmental,Environmental,Environmental Impact
+1123,123,Security,Operational,Operational,Maintenance & Longevity
+1124,124,Stakeholder Management,Health & Safety,Health & Safety,Industrial Relations
+1125,125,Operations,Market Conditions,Strategic,Competitors
+1126,126,Finance,Financial,Financial,Funding
+1127,127,Construction,Regulatory,Compliance,Regulatory Changes
+1128,128,Design,Design and Engineering,Technical,Design and Engineering
+1129,129,Health & Safety,Financial,Economic,Funding
+1130,130,Finance,Environmental,Environmental,Environmental Impact
+1131,131,Finance,Community Relations,Social,Public Opposition
+1132,132,Construction,Regulatory,Compliance,Regulatory Changes
+1133,133,Procurement,Legal Compliance,Compliance,Regulatory Changes
+1134,134,Construction,Environmental,Environmental,Environmental Impact
+1135,135,Procurement,Regulatory,Compliance,Permits and Approvals
+1136,136,Health & Safety,Health & Safety,Health & Safety,Industrial Relations
+1137,137,Human Resources,Community Relations,Social,Public Opposition
+1138,138,Human Resources,Environmental,Environmental,Environmental Impact
+1139,139,Security,Financial,Financial,Cost Overruns
+1140,140,Security,Regulatory,Political,Land Acquisition
+1141,141,Security,Community Relations,Social,Public Opposition
+1142,142,Stakeholder Management,Economic Impact,Strategic,Competitors
+1143,143,Human Resources,Economic Impact,Economic,Market Demand
+1144,144,Legal,Environmental,Environmental,Environmental Impact
+1145,145,Procurement,Design and Engineering,Technical,Structural
+1146,146,Legal,Financial,Financial,Cost Overruns
+1147,147,Construction,Infrastructure Integration,Technical,Technology Adoption
+1148,148,Procurement,Economic Impact,Financial,Cost Overruns
+1149,149,Health & Safety,Health & Safety,Health & Safety,Permits and Approvals
+1150,150,Legal,Economic Impact,Strategic,Market Demand
+1151,151,Procurement,Operational,Operational,Maintenance & Longevity
+1152,152,Stakeholder Management,Community Relations,Political,Land Acquisition
+1153,153,Design,Economic Impact,Economic,Funding
+1154,154,Stakeholder Management,Technical,Technical,Structural
+1155,155,Finance,Community Relations,Social,Public Opposition
+1156,156,Procurement,Community Relations,Political,Land Acquisition
+1157,157,Operations,Political,Political,Public Opposition
+1158,158,Construction,Health & Safety,Health & Safety,Industrial Relations
+1159,159,Stakeholder Management,Operational,Technical,Structural
+1160,160,Operations,Environmental,Environmental,Environmental Impact
+1161,161,Human Resources,Procurement,Operational,Site Conditions
+1162,162,Stakeholder Management,Regulatory,Compliance,Regulatory Changes
+1163,163,Construction,Health & Safety,Health & Safety,Industrial Relations
+1164,164,Finance,Community Relations,Social,Public Opposition
+1165,165,Design,Health & Safety,Health & Safety,Industrial Relations
+1166,166,Environmental,Economic Impact,Financial,Funding
+1167,167,Competitors,Health & Safety,Operational,Supply Chain Disruptions
+1168,168,Human Resources,Community Relations,Social,Public Opposition
+1169,169,Design,Regulatory,Compliance,Regulatory Changes
+1170,170,Finance,Legal Compliance,Compliance,Permits and Approvals
+1171,171,Environmental,Technical,Technical,Structural
+1172,172,Environmental,Health & Safety,Health & Safety,Permits and Approvals
+1173,173,Competitors,Community Relations,Social,Public Opposition
+1174,174,Health & Safety,Health & Safety,Health & Safety,Permits and Approvals
+1175,175,Finance,Regulatory,Political,Regulatory Changes
+1176,176,Finance,Economic Impact,Strategic,Technology Adoption
+1177,177,Technology,Procurement,Operational,Industrial Relations
+1178,178,Technology,Technical,Technical,Structural
+1179,179,Legal,Environmental,Environmental,Environmental Impact
+1180,180,Finance,Regulatory,Political,Regulatory Changes
+1181,181,Environmental,Market Conditions,Economic,Funding
+1182,182,Human Resources,Economic Impact,Economic,Market Demand
+1183,183,Procurement,Market Conditions,Strategic,Competitors
+1184,184,Finance,Technical,Technical,Software/System Integration
+1185,185,Technology,Market Conditions,Economic,Market Demand
+1186,186,Legal,Community Relations,Social,Public Opposition
+1187,187,Operations,Community Relations,Social,Public Opposition
+1188,188,Legal,Health & Safety,Health & Safety,Industrial Relations
+1189,189,Technology,Community Relations,Social,Public Opposition
+1190,190,Competitors,Procurement,Financial,Funding
+1191,191,Design,Environmental,Environmental,Environmental Impact
+1192,192,Construction,Environmental,Environmental,Environmental Impact
+1193,193,Human Resources,Community Relations,Social,Public Opposition
+1194,194,Operations,Financial,Financial,Funding
+1195,195,Construction,Environmental,Environmental,Environmental Impact
+1196,196,Construction,Environmental,Environmental,Environmental Impact
+1197,197,Stakeholder Management,Health & Safety,Health & Safety,Permits and Approvals
+1198,198,Security,Legal Compliance,Compliance,Permits and Approvals
+1199,199,Environmental,Market Conditions,Economic,Market Demand
+1200,200,Legal,Economic Impact,Economic,Funding
+1201,201,Planning,Technical,Technical,Structural
+1202,202,Construction,Health & Safety,Operational,Cost Overruns
+1203,203,Security,Procurement,Financial,Funding
+1204,204,Security,Market Conditions,Strategic,Competitors
+1205,205,Design,Political,Political,Regulatory Changes
+1206,206,Stakeholder Management,Economic Impact,Financial,Funding
+1207,207,Health & Safety,Supply Chain,Operational,Site Conditions
+1208,208,Construction,Environmental,Environmental,Environmental Impact
+1209,209,Construction,Economic Impact,Strategic,Market Demand
+1210,210,Competitors,Environmental,Environmental,Environmental Impact
+1211,211,Technology,Regulatory,Political,Public Opposition
+1212,212,Finance,Supply Chain,Operational,Maintenance & Longevity
+1213,213,Security,Financial,Financial,Funding
+1214,214,Operations,Market Conditions,Strategic,Scope Creep
+1215,215,Construction,Market Conditions,Economic,Market Demand
+1216,216,Planning,Infrastructure Integration,Technical,Structural
+1217,217,Planning,Legal Compliance,Compliance,Permits and Approvals
+1218,218,Competitors,Financial,Financial,Funding
+1219,219,Operations,Political,Political,Public Opposition
+1220,220,Environmental,Operational,Operational,Supply Chain Disruptions
+1221,221,Competitors,Health & Safety,Health & Safety,Permits and Approvals
+1222,222,Stakeholder Management,Infrastructure Integration,Strategic,Market Demand
+1223,223,Operations,Health & Safety,Health & Safety,Permits and Approvals
+1224,224,Health & Safety,Health & Safety,Health & Safety,Industrial Relations
+1225,225,Procurement,Regulatory,Compliance,Regulatory Changes
+1226,226,Design,Design and Engineering,Technical,Technology Adoption
+1227,227,Procurement,Health & Safety,Health & Safety,Permits and Approvals
+1228,228,Human Resources,Regulatory,Political,Land Acquisition
+1229,229,Operations,Legal Compliance,Compliance,Permits and Approvals
+1230,230,Planning,Regulatory,Political,Public Opposition
+1231,231,Environmental,Community Relations,Social,Public Opposition
+1232,232,Design,Health & Safety,Health & Safety,Permits and Approvals
+1233,233,Competitors,Health & Safety,Operational,Supply Chain Disruptions
+1234,234,Legal,Health & Safety,Health & Safety,Industrial Relations
+1235,235,Legal,Environmental,Environmental,Environmental Impact
+1236,236,Human Resources,Health & Safety,Operational,Site Conditions
+1237,237,Human Resources,Procurement,Financial,Cost Overruns
+1238,238,Technology,Environmental,Environmental,Environmental Impact
+1239,239,Security,Operational,Technical,Geotechnical
+1240,240,Design,Community Relations,Political,Regulatory Changes
+1241,241,Health & Safety,Financial,Economic,Funding
+1242,242,Finance,Regulatory,Compliance,Regulatory Changes
+1243,243,Stakeholder Management,Financial,Economic,Market Demand
+1244,244,Human Resources,Design and Engineering,Technical,Structural
+1245,245,Operations,Economic Impact,Strategic,Competitors
+1246,246,Technology,Health & Safety,Operational,Weather/Climate
+1247,247,Legal,Environmental,Environmental,Environmental Impact
+1248,248,Technology,Health & Safety,Health & Safety,Industrial Relations
+1249,249,Legal,Community Relations,Social,Public Opposition
+1250,250,Technology,Community Relations,Social,Public Opposition
+1251,251,Health & Safety,Supply Chain,Operational,Contractor Performance
+1252,252,Procurement,Community Relations,Social,Public Opposition
+1253,253,Finance,Community Relations,Political,Land Acquisition
+1254,254,Stakeholder Management,Financial,Economic,Market Demand
+1255,255,Human Resources,Infrastructure Integration,Strategic,Technology Adoption
+1256,256,Human Resources,Economic Impact,Economic,Market Demand
+1257,257,Human Resources,Infrastructure Integration,Technical,Technology Adoption
+1258,258,Procurement,Community Relations,Social,Public Opposition
+1259,259,Design,Procurement,Financial,Cost Overruns
+1260,260,Environmental,Environmental,Environmental,Environmental Impact
+1261,261,Competitors,Financial,Economic,Funding
+1262,262,Construction,Design and Engineering,Technical,Software/System Integration
+1263,263,Finance,Health & Safety,Health & Safety,Industrial Relations
+1264,264,Stakeholder Management,Financial,Economic,Market Demand
+1265,265,Procurement,Supply Chain,Operational,Site Conditions
+1266,266,Competitors,Community Relations,Social,Public Opposition
+1267,267,Legal,Design and Engineering,Technical,Software/System Integration
+1268,268,Legal,Regulatory,Political,Land Acquisition
+1269,269,Planning,Procurement,Operational,Industrial Relations
+1270,270,Human Resources,Community Relations,Social,Public Opposition
+1271,271,Legal,Economic Impact,Strategic,Market Demand
+1272,272,Technology,Economic Impact,Strategic,Technology Adoption
+1273,273,Construction,Supply Chain,Operational,Project Schedule
+1274,274,Finance,Market Conditions,Economic,Funding
+1275,275,Design,Environmental,Environmental,Environmental Impact
+1276,276,Stakeholder Management,Community Relations,Political,Land Acquisition
+1277,277,Stakeholder Management,Health & Safety,Operational,Cost Overruns
+1278,278,Design,Infrastructure Integration,Strategic,Competitors
+1279,279,Legal,Design and Engineering,Technical,Structural
+1280,280,Human Resources,Operational,Operational,Weather/Climate
+1281,281,Stakeholder Management,Economic Impact,Strategic,Market Demand
+1282,282,Planning,Economic Impact,Economic,Funding
+1283,283,Environmental,Infrastructure Integration,Technical,Software/System Integration
+1284,284,Stakeholder Management,Regulatory,Compliance,Regulatory Changes
+1285,285,Stakeholder Management,Procurement,Financial,Funding
+1286,286,Construction,Community Relations,Social,Public Opposition
+1287,287,Environmental,Economic Impact,Strategic,Competitors
+1288,288,Health & Safety,Market Conditions,Strategic,Scope Creep
+1289,289,Legal,Community Relations,Social,Public Opposition
+1290,290,Construction,Health & Safety,Health & Safety,Industrial Relations
+1291,291,Planning,Operational,Technical,Structural
+1292,292,Human Resources,Community Relations,Political,Public Opposition
+1293,293,Technology,Market Conditions,Economic,Market Demand
+1294,294,Procurement,Legal Compliance,Compliance,Permits and Approvals
+1295,295,Security,Environmental,Environmental,Environmental Impact
+1296,296,Planning,Environmental,Environmental,Environmental Impact
+1297,297,Competitors,Environmental,Environmental,Environmental Impact
+1298,298,Finance,Health & Safety,Health & Safety,Industrial Relations
+1299,299,Design,Design and Engineering,Technical,Technology Adoption
+1300,300,Finance,Health & Safety,Operational,Site Conditions
+1301,301,Planning,Economic Impact,Financial,Cost Overruns
+1302,302,Procurement,Procurement,Financial,Funding
+1303,303,Procurement,Economic Impact,Economic,Market Demand
+1304,304,Environmental,Operational,Operational,Resource Availability
+1305,305,Environmental,Health & Safety,Health & Safety,Permits and Approvals
+1306,306,Environmental,Financial,Economic,Market Demand
+1307,307,Environmental,Community Relations,Political,Land Acquisition
+1308,308,Finance,Health & Safety,Health & Safety,Permits and Approvals
+1309,309,Environmental,Design and Engineering,Technical,Structural
+1310,310,Competitors,Economic Impact,Financial,Funding
+1311,311,Environmental,Health & Safety,Health & Safety,Permits and Approvals
+1312,312,Stakeholder Management,Market Conditions,Strategic,Market Demand
+1313,313,Competitors,Environmental,Environmental,Environmental Impact
+1314,314,Design,Community Relations,Social,Public Opposition
+1315,315,Security,Financial,Economic,Funding
+1316,316,Human Resources,Community Relations,Social,Public Opposition
+1317,317,Health & Safety,Political,Political,Land Acquisition
+1318,318,Procurement,Economic Impact,Strategic,Competitors
+1319,319,Technology,Legal Compliance,Compliance,Regulatory Changes
+1320,320,Planning,Environmental,Environmental,Environmental Impact
+1321,321,Construction,Community Relations,Social,Public Opposition
+1322,322,Procurement,Community Relations,Social,Public Opposition
+1323,323,Technology,Regulatory,Compliance,Regulatory Changes
+1324,324,Legal,Procurement,Financial,Funding
+1325,325,Procurement,Health & Safety,Health & Safety,Permits and Approvals
+1326,326,Environmental,Community Relations,Social,Public Opposition
+1327,327,Finance,Health & Safety,Health & Safety,Industrial Relations
+1328,328,Human Resources,Economic Impact,Strategic,Competitors
+1329,329,Operations,Operational,Technical,Structural
+1330,330,Environmental,Legal Compliance,Compliance,Regulatory Changes
+1331,331,Finance,Economic Impact,Economic,Market Demand
+1332,332,Legal,Community Relations,Social,Public Opposition
+1333,333,Operations,Community Relations,Social,Public Opposition
+1334,334,Finance,Infrastructure Integration,Technical,Geotechnical
+1335,335,Procurement,Health & Safety,Health & Safety,Permits and Approvals
+1336,336,Health & Safety,Political,Political,Regulatory Changes
+1337,337,Stakeholder Management,Operational,Operational,Cost Overruns
+1338,338,Technology,Design and Engineering,Technical,Structural
+1339,339,Competitors,Financial,Financial,Funding
+1340,340,Security,Financial,Financial,Funding
+1341,341,Construction,Infrastructure Integration,Technical,Software/System Integration
+1342,342,Human Resources,Community Relations,Political,Land Acquisition
+1343,343,Health & Safety,Design and Engineering,Technical,Geotechnical
+1344,344,Planning,Operational,Operational,Supply Chain Disruptions
+1345,345,Human Resources,Environmental,Environmental,Environmental Impact
+1346,346,Technology,Infrastructure Integration,Strategic,Technology Adoption
+1347,347,Operations,Health & Safety,Health & Safety,Industrial Relations
+1348,348,Competitors,Community Relations,Social,Public Opposition
+1349,349,Health & Safety,Health & Safety,Operational,Cost Overruns
+1350,350,Finance,Community Relations,Social,Public Opposition
+1351,351,Health & Safety,Health & Safety,Health & Safety,Industrial Relations
+1352,352,Health & Safety,Community Relations,Social,Public Opposition
+1353,353,Finance,Community Relations,Political,Public Opposition
+1354,354,Planning,Community Relations,Political,Public Opposition
+1355,355,Legal,Procurement,Financial,Cost Overruns
+1356,356,Legal,Financial,Economic,Funding
+1357,357,Design,Supply Chain,Operational,Supply Chain Disruptions
+1358,358,Stakeholder Management,Community Relations,Social,Public Opposition
+1359,359,Legal,Technical,Technical,Software/System Integration
+1360,360,Procurement,Design and Engineering,Technical,Software/System Integration
+1361,361,Finance,Health & Safety,Health & Safety,Permits and Approvals
+1362,362,Procurement,Technical,Technical,Software/System Integration
+1363,363,Operations,Community Relations,Social,Public Opposition
+1364,364,Legal,Community Relations,Social,Public Opposition
+1365,365,Competitors,Infrastructure Integration,Strategic,Technology Adoption
+1366,366,Environmental,Community Relations,Social,Public Opposition
+1367,367,Competitors,Market Conditions,Economic,Market Demand
+1368,368,Stakeholder Management,Health & Safety,Operational,Industrial Relations
+1369,369,Construction,Supply Chain,Operational,Maintenance & Longevity
+1370,370,Stakeholder Management,Regulatory,Political,Regulatory Changes
+1371,371,Technology,Procurement,Operational,Site Conditions
+1372,372,Operations,Infrastructure Integration,Strategic,Technology Adoption
+1373,373,Planning,Legal Compliance,Compliance,Regulatory Changes
+1374,374,Finance,Regulatory,Compliance,Permits and Approvals
+1375,375,Environmental,Market Conditions,Economic,Market Demand
+1376,376,Operations,Regulatory,Compliance,Permits and Approvals
+1377,377,Health & Safety,Regulatory,Compliance,Permits and Approvals
+1378,378,Operations,Health & Safety,Health & Safety,Industrial Relations
+1379,379,Stakeholder Management,Procurement,Financial,Cost Overruns
+1380,380,Construction,Environmental,Environmental,Environmental Impact
+1381,381,Finance,Financial,Economic,Market Demand
+1382,382,Environmental,Environmental,Environmental,Environmental Impact
+1383,383,Environmental,Regulatory,Compliance,Regulatory Changes
+1384,384,Design,Environmental,Environmental,Environmental Impact
+1385,385,Security,Community Relations,Social,Public Opposition
+1386,386,Construction,Health & Safety,Health & Safety,Permits and Approvals
+1387,387,Operations,Infrastructure Integration,Strategic,Market Demand
+1388,388,Human Resources,Market Conditions,Strategic,Market Demand
+1389,389,Health & Safety,Operational,Operational,Supply Chain Disruptions
+1390,390,Procurement,Political,Political,Regulatory Changes
+1391,391,Finance,Procurement,Financial,Funding
+1392,392,Technology,Community Relations,Political,Land Acquisition
+1393,393,Design,Market Conditions,Economic,Market Demand
+1394,394,Stakeholder Management,Market Conditions,Economic,Market Demand
+1395,395,Finance,Health & Safety,Health & Safety,Permits and Approvals
+1396,396,Procurement,Environmental,Environmental,Environmental Impact
+1397,397,Design,Legal Compliance,Compliance,Permits and Approvals
+1398,398,Security,Health & Safety,Health & Safety,Permits and Approvals
+1399,399,Finance,Environmental,Environmental,Environmental Impact
+1400,400,Security,Health & Safety,Health & Safety,Industrial Relations
+1401,401,Human Resources,Health & Safety,Health & Safety,Permits and Approvals
+1402,402,Procurement,Market Conditions,Economic,Funding
+1403,403,Technology,Procurement,Operational,Supply Chain Disruptions
+1404,404,Finance,Regulatory,Compliance,Permits and Approvals
+1405,405,Finance,Supply Chain,Operational,Project Schedule
+1406,406,Human Resources,Health & Safety,Operational,Weather/Climate
+1407,407,Construction,Infrastructure Integration,Technical,Technology Adoption
+1408,408,Human Resources,Political,Political,Land Acquisition
+1409,409,Planning,Legal Compliance,Compliance,Regulatory Changes
+1410,410,Operations,Health & Safety,Health & Safety,Industrial Relations
+1411,411,Planning,Health & Safety,Health & Safety,Industrial Relations
+1412,412,Planning,Market Conditions,Economic,Market Demand
+1413,413,Procurement,Procurement,Financial,Cost Overruns
+1414,414,Technology,Supply Chain,Operational,Maintenance & Longevity
+1415,415,Human Resources,Environmental,Environmental,Environmental Impact
+1416,416,Human Resources,Market Conditions,Economic,Market Demand
+1417,417,Construction,Financial,Financial,Cost Overruns
+1418,418,Design,Operational,Technical,Design and Engineering
+1419,419,Operations,Community Relations,Social,Public Opposition
+1420,420,Procurement,Operational,Technical,Structural
+1421,421,Technology,Environmental,Environmental,Environmental Impact
+1422,422,Construction,Community Relations,Social,Public Opposition
+1423,423,Design,Infrastructure Integration,Technical,Geotechnical
+1424,424,Human Resources,Community Relations,Social,Public Opposition
+1425,425,Design,Financial,Economic,Market Demand
+1426,426,Finance,Market Conditions,Economic,Funding
+1427,427,Technology,Operational,Technical,Software/System Integration
+1428,428,Procurement,Technical,Technical,Design and Engineering
+1429,429,Planning,Health & Safety,Health & Safety,Industrial Relations
+1430,430,Design,Financial,Economic,Funding
+1431,431,Procurement,Operational,Technical,Software/System Integration
+1432,432,Construction,Economic Impact,Financial,Cost Overruns
+1433,433,Procurement,Financial,Financial,Funding
+1434,434,Environmental,Market Conditions,Economic,Market Demand
+1435,435,Planning,Design and Engineering,Technical,Design and Engineering
+1436,436,Design,Financial,Financial,Funding
+1437,437,Human Resources,Infrastructure Integration,Strategic,Scope Creep
+1438,438,Planning,Infrastructure Integration,Strategic,Scope Creep
+1439,439,Procurement,Environmental,Environmental,Environmental Impact
+1440,440,Procurement,Supply Chain,Operational,Weather/Climate
+1441,441,Human Resources,Legal Compliance,Compliance,Permits and Approvals
+1442,442,Procurement,Regulatory,Compliance,Permits and Approvals
+1443,443,Operations,Infrastructure Integration,Strategic,Market Demand
+1444,444,Finance,Community Relations,Social,Public Opposition
+1445,445,Human Resources,Design and Engineering,Technical,Structural
+1446,446,Construction,Legal Compliance,Compliance,Regulatory Changes
+1447,447,Security,Procurement,Operational,Maintenance & Longevity
+1448,448,Legal,Regulatory,Political,Land Acquisition
+1449,449,Security,Environmental,Environmental,Environmental Impact
+1450,450,Finance,Economic Impact,Strategic,Scope Creep
+1451,451,Environmental,Regulatory,Compliance,Regulatory Changes
+1452,452,Operations,Community Relations,Political,Land Acquisition
+1453,453,Procurement,Economic Impact,Financial,Funding
+1454,454,Procurement,Political,Political,Land Acquisition
+1455,455,Procurement,Community Relations,Social,Public Opposition
+1456,456,Environmental,Environmental,Environmental,Environmental Impact
+1457,457,Human Resources,Infrastructure Integration,Technical,Structural
+1458,458,Legal,Health & Safety,Health & Safety,Industrial Relations
+1459,459,Construction,Health & Safety,Operational,Project Schedule
+1460,460,Legal,Procurement,Financial,Funding
+1461,461,Construction,Environmental,Environmental,Environmental Impact
+1462,462,Finance,Environmental,Environmental,Environmental Impact
+1463,463,Environmental,Health & Safety,Health & Safety,Industrial Relations
+1464,464,Construction,Regulatory,Compliance,Regulatory Changes
+1465,465,Finance,Procurement,Financial,Cost Overruns
+1466,466,Human Resources,Health & Safety,Operational,Site Conditions
+1467,467,Health & Safety,Regulatory,Compliance,Permits and Approvals
+1468,468,Security,Health & Safety,Operational,Industrial Relations
+1469,469,Operations,Health & Safety,Health & Safety,Permits and Approvals
+1470,470,Finance,Operational,Technical,Design and Engineering
+1471,471,Technology,Community Relations,Social,Public Opposition
+1472,472,Stakeholder Management,Operational,Technical,Structural
+1473,473,Stakeholder Management,Economic Impact,Financial,Cost Overruns
+1474,474,Competitors,Market Conditions,Strategic,Market Demand
+1475,475,Stakeholder Management,Community Relations,Social,Public Opposition
+1476,476,Construction,Economic Impact,Financial,Funding
+1477,477,Security,Health & Safety,Health & Safety,Permits and Approvals
+1478,478,Security,Health & Safety,Health & Safety,Industrial Relations
+1479,479,Construction,Political,Political,Regulatory Changes
+1480,480,Human Resources,Environmental,Environmental,Environmental Impact
+1481,481,Technology,Environmental,Environmental,Environmental Impact
+1482,482,Competitors,Health & Safety,Health & Safety,Industrial Relations
+1483,483,Planning,Health & Safety,Health & Safety,Permits and Approvals
+1484,484,Finance,Community Relations,Social,Public Opposition
+1485,485,Operations,Environmental,Environmental,Environmental Impact
+1486,486,Human Resources,Supply Chain,Operational,Project Schedule
+1487,487,Finance,Environmental,Environmental,Environmental Impact
+1488,488,Security,Regulatory,Compliance,Permits and Approvals
+1489,489,Environmental,Economic Impact,Strategic,Scope Creep
+1490,490,Environmental,Community Relations,Social,Public Opposition
+1491,491,Operations,Operational,Technical,Design and Engineering
+1492,492,Technology,Infrastructure Integration,Strategic,Scope Creep
+1493,493,Operations,Regulatory,Political,Regulatory Changes
+1494,494,Design,Environmental,Environmental,Environmental Impact
+1495,495,Human Resources,Community Relations,Social,Public Opposition
+1496,496,Health & Safety,Health & Safety,Health & Safety,Industrial Relations
+1497,497,Procurement,Economic Impact,Financial,Cost Overruns
+1498,498,Legal,Environmental,Environmental,Environmental Impact
+1499,499,Technology,Community Relations,Political,Public Opposition
+1500,500,Technology,Legal Compliance,Compliance,Regulatory Changes
+1501,14,Stakeholder Management,Community Relations,Financial,Material Shortage
+1502,14,Stakeholder Management,Community Relations,Environmental,Legal Approval
+1503,14,Stakeholder Management,Community Relations,Technical,Design and Engineering
+1504,100,Stakeholder Management,Environmental,Forest,Infrastructure shortage
+1505,100,Stakeholder Management,Environmental,Financial,Labour Shortage
+1506,100,Stakeholder Management,Environmental,Financial,Cost Overruns
+1507,100,Stakeholder Management,Environmental,Forest,Infrastructure shortage

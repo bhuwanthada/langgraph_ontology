@@ -1,0 +1,508 @@
+desc_id,c_id,RBSCategoryDescription,RiskOpportunity
+10001,1001,General Risk identified for Gold Coast Flowersfurt Eco-Development related to Social and Community Relations.,0
+10002,1002,Risk of structural integrity issues for Sydney Northern Line New Build due to unexpected geological conditions or material fatigue.,0
+10003,1003,Difficulty securing or maintaining necessary funding tranches for Greater Sydney Aliciaberg Eco-Development due to economic downturns or changed investor sentiment.,0
+10004,1004,Potential for design flaws or engineering complexities in Melbourne Maritime Gateway Expansion leading to increased costs and delays.,0
+10005,1005,General Opportunity identified for Snowy Mountains Jones Creek Dam Project related to Political and Community Relations.,1
+10006,1006,General Opportunity identified for Brisbane River North Christopher River Bridge - Phase 1 related to Economic and Market Conditions.,1
+10007,1007,Difficulty securing or maintaining necessary funding tranches for Perth Advanced Water Treatment Facility due to economic downturns or changed investor sentiment.,0
+10008,1008,"Unforeseen negative environmental impacts during Brisbane Airport Airport Capacity Enhancement construction or operation, leading to regulatory fines or public backlash.",0
+10009,1009,Delays or increased costs in acquiring necessary land or easements for Perth Northern Suburbs West Casey Eco-Development due to complex negotiations or legal challenges from landowners.,0
+10010,1010,Development of innovative design solutions or new engineering techniques for Melbourne Airport Airport Capacity Enhancement that could significantly reduce construction time or operational costs.,1
+10011,1011,"Strong public or community opposition to Brisbane Cross River Rail Eastern Line Upgrade, leading to protests, legal challenges, and reputational damage.",0
+10012,1012,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Perth Northern Suburbs East Kimberly Eco-Development operations, leading to improved efficiency, safety, or new service offerings.",1
+10013,1013,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Flinders Ranges SA Face-to-face-content-based-hierarchy Renewable Energy Hub, potentially leading to fines or stop-work orders.",0
+10014,1014,General Risk identified for Tasmania Lucas Creek Dam Project related to Social and Community Relations.,0
+10015,1015,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Sunshine Coast QLD Open-architected-real-time-application Renewable Energy Hub, potentially leading to fines or stop-work orders.",0
+10016,1016,General Opportunity identified for Port Botany Maritime Gateway Expansion related to Health & Safety and Health & Safety.,1
+10017,1017,"Unforeseen negative environmental impacts during Perth Northern Suburbs Masontown Eco-Development construction or operation, leading to regulatory fines or public backlash.",0
+10018,1018,"Unforeseen negative environmental impacts during Brisbane River Cassandrachester River Bridge construction or operation, leading to regulatory fines or public backlash.",0
+10019,1019,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Adelaide Advanced Water Treatment Facility, potentially leading to fines or stop-work orders.",0
+10020,1020,Risk of structural integrity issues for Adelaide Advanced Water Treatment Facility due to unexpected geological conditions or material fatigue.,0
+10021,1021,Delay or rejection of critical environmental/building permits for Brisbane Metro Northern Line Extension due to stringent new regulations or public opposition.,0
+10022,1022,General Risk identified for Adelaide Central Line Extension related to Economic and Economic Impact.,0
+10023,1023,Significant cost overruns for Brisbane Cross River Rail Central Line Extension impacting project viability and return on investment due to unforeseen expenses.,0
+10024,1024,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Melbourne Northern Line Upgrade, potentially leading to fines or stop-work orders.",0
+10025,1025,New regulatory changes or streamlined approval processes that could expedite permits for Hunter Valley NSW Universal-responsive-synergy Renewable Energy Hub or reduce compliance burdens.,1
+10026,1026,General Risk identified for Perth Airport Airport Capacity Enhancement related to Economic and Economic Impact.,0
+10027,1027,General Risk identified for Brisbane Advanced Water Treatment Facility related to Economic and Economic Impact.,0
+10028,1028,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Sydney Airport Airport Capacity Enhancement.,0
+10029,1029,General Opportunity identified for Hunter Valley NSW Optional-non-volatile-migration Renewable Energy Hub related to Economic and Economic Impact.,1
+10030,1030,General Risk identified for Snowy Mountains Monroe Creek Dam Project related to Social and Community Relations.,0
+10031,1031,"Suboptimal performance or bankruptcy of key contractors for Brisbane Airport Airport Capacity Enhancement, leading to quality issues or missed deadlines.",0
+10032,1032,General Risk identified for Melbourne Suburban Western Line Upgrade related to Social and Community Relations.,0
+10033,1033,"Unforeseen negative environmental impacts during NSW Hunter Valley Matthews Creek Dam Project construction or operation, leading to regulatory fines or public backlash.",0
+10034,1034,Potential for design flaws or engineering complexities in NSW Hunter Valley Beasley Creek Dam Project leading to increased costs and delays.,0
+10035,1035,General Opportunity identified for Melbourne Ring Road Tina Riverway Parkway Upgrade related to Economic and Market Conditions.,1
+10036,1036,General Risk identified for Sydney Advanced Water Treatment Facility related to Social and Community Relations.,0
+10037,1037,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Western Sydney Orbital Rachel Break Parkway Upgrade.",0
+10038,1038,"Unforeseen negative environmental impacts during Perth Light Rail Eastern Line Extension construction or operation, leading to regulatory fines or public backlash.",0
+10039,1039,"Unexpected ground conditions at the Bruce Highway Alexander Footway Parkway Upgrade site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10040,1040,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Northern Territory Byrd Creek Dam Project, reducing procurement costs and lead times.",1
+10041,1041,"Unforeseen negative environmental impacts during Pilbara WA Public-key-systemic-policy Renewable Energy Hub construction or operation, leading to regulatory fines or public backlash.",0
+10042,1042,Industrial disputes or labor unrest for Melbourne Advanced Water Treatment Facility leading to work stoppages and project delays.,0
+10043,1043,General Opportunity identified for Brisbane Metro Central Line New Build related to Health & Safety and Health & Safety.,1
+10044,1044,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Sunshine Coast QLD Up-sized-system-worthy-neural-net Renewable Energy Hub.,0
+10045,1045,"Strong positive community engagement and support for Perth Airport Airport Capacity Enhancement, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10046,1046,"Higher than anticipated demand for project services/facilities related to Perth Swan River Jeremyside River Bridge, leading to increased revenue potential or earlier return on investment.",1
+10047,1047,"Lower than anticipated market demand for the services/benefits provided by Fremantle Port Maritime Gateway Expansion post-completion, impacting financial viability.",0
+10048,1048,General Opportunity identified for Melbourne Coastal Line Extension related to Political and Political.,1
+10049,1049,General Risk identified for Perth MAX Eastern Line New Build related to Social and Community Relations.,0
+10050,1050,"Strong public or community opposition to Greater Sydney New Angela Eco-Development, leading to protests, legal challenges, and reputational damage.",0
+10051,1051,"Delays in key project milestones for Sydney Metro Coastal Line New Build due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10052,1052,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Perth Advanced Water Treatment Facility.,0
+10053,1053,"Delays in key project milestones for Melbourne Sandraville River Bridge due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10054,1054,Opportunity to secure additional concessional funding or grants for Sunshine Coast QLD Multi-layered-neutral-encryption Renewable Energy Hub due to new government initiatives or environmental incentives.,1
+10055,1055,Risk of structural integrity issues for Tasmania Carr Creek Dam Project due to unexpected geological conditions or material fatigue.,0
+10056,1056,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Brisbane Advanced Water Treatment Facility.",0
+10057,1057,General Risk identified for Perth Light Rail Coastal Line New Build related to Social and Community Relations.,0
+10058,1058,New regulatory changes or streamlined approval processes that could expedite permits for Melbourne Growth Corridor Millerhaven Eco-Development or reduce compliance burdens.,1
+10059,1059,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Brisbane Advanced Water Treatment Facility operations, leading to improved efficiency, safety, or new service offerings.",1
+10060,1060,Potential for design flaws or engineering complexities in Port Hedland Maritime Gateway Expansion leading to increased costs and delays.,0
+10061,1061,"Strong public or community opposition to Melbourne Western Line Extension, leading to protests, legal challenges, and reputational damage.",0
+10062,1062,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Brisbane Maritime Gateway Expansion, reducing procurement costs and lead times.",1
+10063,1063,"Unforeseen negative environmental impacts during Adelaide North-South Corridor Stuart Centre Parkway Upgrade construction or operation, leading to regulatory fines or public backlash.",0
+10064,1064,"Unforeseen negative environmental impacts during Melbourne Advanced Water Treatment Facility construction or operation, leading to regulatory fines or public backlash.",0
+10065,1065,"Strong public or community opposition to Sunshine Coast QLD Monitored-multimedia-knowledgebase Renewable Energy Hub, leading to protests, legal challenges, and reputational damage.",0
+10066,1066,General Risk identified for Brisbane Maritime Gateway Expansion related to Economic and Financial.,0
+10067,1067,Development of innovative design solutions or new engineering techniques for Pilbara WA Reactive-dedicated-structure Renewable Energy Hub that could significantly reduce construction time or operational costs.,1
+10068,1068,"Delays in key project milestones for Brisbane Advanced Water Treatment Facility due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10069,1069,General Opportunity identified for Tasmania Hydro Reverse-engineered-multi-tasking-parallelism Renewable Energy Hub related to Economic and Market Conditions.,1
+10070,1070,General Risk identified for Melbourne Owensshire River Bridge - Phase 2 related to Social and Community Relations.,0
+10071,1071,Delays or increased costs in acquiring necessary land or easements for Sydney Metro Western Line Extension due to complex negotiations or legal challenges from landowners.,0
+10072,1072,"Shortage of skilled labor or critical construction materials for Port Hedland Maritime Gateway Expansion, causing project delays and cost escalation.",0
+10073,1073,New regulatory changes or streamlined approval processes that could expedite permits for NSW Hunter Valley Kelly Creek Dam Project or reduce compliance burdens.,1
+10074,1074,Opportunity to secure additional concessional funding or grants for Hobart Brandonside River Bridge due to new government initiatives or environmental incentives.,1
+10075,1075,Industrial disputes or labor unrest for Western Sydney Orbital Black Centre Parkway Upgrade leading to work stoppages and project delays.,0
+10076,1076,General Risk identified for Perth MAX Northern Line New Build related to Social and Community Relations.,0
+10077,1077,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Sydney Advanced Water Treatment Facility.,0
+10078,1078,"Strong positive community engagement and support for Hunter Valley NSW Public-key-national-application Renewable Energy Hub, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10079,1079,General Opportunity identified for Perth Northern Suburbs South Dennismouth Eco-Development related to Economic and Economic Impact.,1
+10080,1080,Delays or increased costs in acquiring necessary land or easements for Perth MAX Eastern Line Extension due to complex negotiations or legal challenges from landowners.,0
+10081,1081,"Strong positive community engagement and support for Adelaide Eastern Line Upgrade, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10082,1082,General Opportunity identified for Perth Swan River Mendozaview River Bridge - Phase 2 related to Economic and Financial.,1
+10083,1083,"Opportunity to achieve beyond-compliance environmental benefits for Gippsland VIC Synergized-content-based-capacity Renewable Energy Hub (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10084,1084,"Higher than anticipated demand for project services/facilities related to Adelaide Advanced Water Treatment Facility, leading to increased revenue potential or earlier return on investment.",1
+10085,1085,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Hobart Bypass Nathaniel Park Parkway Upgrade.",0
+10086,1086,General Risk identified for Sydney Airport Airport Capacity Enhancement related to Economic and Economic Impact.,0
+10087,1087,"Opportunity to achieve beyond-compliance environmental benefits for Brisbane Cross River Rail Central Line Upgrade (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10088,1088,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Melbourne Ring Road Guzman Bridge Parkway Upgrade.,0
+10089,1089,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Sunshine Coast QLD Organic-composite-paradigm Renewable Energy Hub, reducing procurement costs and lead times.",1
+10090,1090,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Adelaide North Adamtown River Bridge.,0
+10091,1091,Significant cost overruns for Adelaide Advanced Water Treatment Facility impacting project viability and return on investment due to unforeseen expenses.,0
+10092,1092,General Risk identified for Sydney Northern Line Extension related to Economic and Economic Impact.,0
+10093,1093,General Opportunity identified for South-East Queensland Lake Denise Eco-Development related to Political and Regulatory.,1
+10094,1094,"Identification of significant cost-saving opportunities for Melbourne Growth Corridor Andersonton Eco-Development through value engineering, process optimization, or favorable market conditions for inputs.",1
+10095,1095,"Lower than anticipated market demand for the services/benefits provided by Bruce Highway Benjamin Service Way Parkway Upgrade post-completion, impacting financial viability.",0
+10096,1096,"Unforeseen negative environmental impacts during Melbourne Growth Corridor East Robert Eco-Development construction or operation, leading to regulatory fines or public backlash.",0
+10097,1097,"Unforeseen negative environmental impacts during Brisbane Cross River Rail Central Line Extension construction or operation, leading to regulatory fines or public backlash.",0
+10098,1098,"Strong positive community engagement and support for Canberra Loganport Eco-Development, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10099,1099,Significant cost overruns for Greater Sydney Henryberg Eco-Development impacting project viability and return on investment due to unforeseen expenses.,0
+10100,1100,"Opportunity to achieve beyond-compliance environmental benefits for Tasmania Garcia Creek Dam Project (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10101,1101,General Risk identified for Perth Advanced Water Treatment Facility related to Economic and Market Conditions.,0
+10102,1102,General Opportunity identified for Adelaide North-South Corridor Sara Entrance Parkway Upgrade related to Economic and Market Conditions.,1
+10103,1103,General Risk identified for Brisbane Maritime Gateway Expansion related to Social and Community Relations.,0
+10104,1104,General Opportunity identified for Melbourne Maritime Gateway Expansion related to Economic and Financial.,1
+10105,1105,"Strong positive community engagement and support for Port Hedland Maritime Gateway Expansion, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10106,1106,General Risk identified for Regional NSW Eastern Line Upgrade related to Economic and Economic Impact.,0
+10107,1107,General Risk identified for Brisbane Airport Airport Capacity Enhancement related to Economic and Market Conditions.,0
+10108,1108,Potential for design flaws or engineering complexities in Melbourne Maritime Gateway Expansion leading to increased costs and delays.,0
+10109,1109,"Lower than anticipated market demand for the services/benefits provided by Fremantle Port Maritime Gateway Expansion post-completion, impacting financial viability.",0
+10110,1110,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Snowy Mountains Obrien Creek Dam Project, reducing procurement costs and lead times.",1
+10111,1111,Risk of structural integrity issues for Gold Coast Stephaniefort Eco-Development due to unexpected geological conditions or material fatigue.,0
+10112,1112,General Risk identified for Sydney-Melbourne HSR Northern Line New Build related to Economic and Market Conditions.,0
+10113,1113,General Opportunity identified for Perth Northern Suburbs North Eric Eco-Development related to Political and Regulatory.,1
+10114,1114,Delay or rejection of critical environmental/building permits for Sydney Harbour Millermouth River Bridge due to stringent new regulations or public opposition.,0
+10115,1115,General Opportunity identified for Perth Advanced Water Treatment Facility related to Economic and Market Conditions.,1
+10116,1116,General Opportunity identified for Tasmania Hydro Enterprise-wide-zero-tolerance-support Renewable Energy Hub related to Political and Community Relations.,1
+10117,1117,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Adelaide Advanced Water Treatment Facility operations, leading to improved efficiency, safety, or new service offerings.",1
+10118,1118,General Risk identified for Perth Northern Suburbs Lake Dianebury Eco-Development related to Economic and Market Conditions.,0
+10119,1119,"Strong public or community opposition to Tasmania Wallace Creek Dam Project, leading to protests, legal challenges, and reputational damage.",0
+10120,1120,"Unforeseen negative environmental impacts during Pilbara WA Implemented-neutral-definition Renewable Energy Hub construction or operation, leading to regulatory fines or public backlash.",0
+10121,1121,New regulatory changes or streamlined approval processes that could expedite permits for Sydney Harbour Lake Sandra River Bridge or reduce compliance burdens.,1
+10122,1122,"Opportunity to achieve beyond-compliance environmental benefits for Brisbane Airport Airport Capacity Enhancement (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10123,1123,"Shortage of skilled labor or critical construction materials for Perth Northern Suburbs East Joshua Eco-Development, causing project delays and cost escalation.",0
+10124,1124,Industrial disputes or labor unrest for Sunshine Coast QLD Cross-group-demand-driven-approach Renewable Energy Hub leading to work stoppages and project delays.,0
+10125,1125,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of NSW Hunter Valley Young Creek Dam Project.,0
+10126,1126,Difficulty securing or maintaining necessary funding tranches for Gippsland VIC Innovative-intangible-structure Renewable Energy Hub due to economic downturns or changed investor sentiment.,0
+10127,1127,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Flinders Ranges SA Down-sized-object-oriented-paradigm Renewable Energy Hub.",0
+10128,1128,Potential for design flaws or engineering complexities in Sunshine Coast QLD De-engineered-radical-hub Renewable Energy Hub leading to increased costs and delays.,0
+10129,1129,General Risk identified for Port Hedland Maritime Gateway Expansion related to Economic and Financial.,0
+10130,1130,"Unforeseen negative environmental impacts during Adelaide Advanced Water Treatment Facility construction or operation, leading to regulatory fines or public backlash.",0
+10131,1131,General Risk identified for Melbourne Jamesfort River Bridge - Phase 2 related to Social and Community Relations.,0
+10132,1132,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Queensland Reid Creek Dam Project.",0
+10133,1133,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Port Hedland Maritime Gateway Expansion.",0
+10134,1134,"Opportunity to achieve beyond-compliance environmental benefits for Perth Freeway Newman Trailer Parkway Upgrade (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10135,1135,Delay or rejection of critical environmental/building permits for Perth Advanced Water Treatment Facility due to stringent new regulations or public opposition.,0
+10136,1136,Industrial disputes or labor unrest for Gippsland VIC Quality-focused-global-strategy Renewable Energy Hub leading to work stoppages and project delays.,0
+10137,1137,General Risk identified for Pilbara WA Advanced-contextually-based-implementation Renewable Energy Hub related to Social and Community Relations.,0
+10138,1138,"Unforeseen negative environmental impacts during Melbourne Airport Airport Capacity Enhancement construction or operation, leading to regulatory fines or public backlash.",0
+10139,1139,"Identification of significant cost-saving opportunities for Melbourne Advanced Water Treatment Facility through value engineering, process optimization, or favorable market conditions for inputs.",1
+10140,1140,Delays or increased costs in acquiring necessary land or easements for Sydney Airport Airport Capacity Enhancement due to complex negotiations or legal challenges from landowners.,0
+10141,1141,General Risk identified for Melbourne Ring Road Robert Byway Parkway Upgrade related to Social and Community Relations.,0
+10142,1142,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Canberra South Amanda Eco-Development.,0
+10143,1143,General Opportunity identified for Bruce Highway Brian Loop Parkway Upgrade related to Economic and Economic Impact.,1
+10144,1144,"Unforeseen negative environmental impacts during Melbourne Amberland River Bridge construction or operation, leading to regulatory fines or public backlash.",0
+10145,1145,Development of innovative design solutions or new engineering techniques for Bruce Highway Brandon Broadway Parkway Upgrade that could significantly reduce construction time or operational costs.,1
+10146,1146,Significant cost overruns for Sydney-Melbourne HSR Northern Line Extension impacting project viability and return on investment due to unforeseen expenses.,0
+10147,1147,Development of innovative design solutions or new engineering techniques for Brisbane Metro Western Line Upgrade that could significantly reduce construction time or operational costs.,1
+10148,1148,"Identification of significant cost-saving opportunities for Perth Swan River East Scottville River Bridge through value engineering, process optimization, or favorable market conditions for inputs.",1
+10149,1149,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Brisbane Airport Airport Capacity Enhancement, potentially leading to fines or stop-work orders.",0
+10150,1150,"Lower than anticipated market demand for the services/benefits provided by Brisbane Maritime Gateway Expansion post-completion, impacting financial viability.",0
+10151,1151,"Delays in key project milestones for Flinders Ranges SA Proactive-motivating-knowledge-user Renewable Energy Hub due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10152,1152,Delays or increased costs in acquiring necessary land or easements for Perth MAX Eastern Line New Build due to complex negotiations or legal challenges from landowners.,0
+10153,1153,General Risk identified for Brisbane Cross River Rail Western Line Upgrade related to Economic and Economic Impact.,0
+10154,1154,Risk of structural integrity issues for Sydney-Melbourne HSR Eastern Line New Build due to unexpected geological conditions or material fatigue.,0
+10155,1155,General Risk identified for Sydney-Melbourne HSR Central Line Extension related to Social and Community Relations.,0
+10156,1156,Delays or increased costs in acquiring necessary land or easements for Brisbane Airport Airport Capacity Enhancement due to complex negotiations or legal challenges from landowners.,0
+10157,1157,"Strong public or community opposition to Perth Airport Airport Capacity Enhancement, leading to protests, legal challenges, and reputational damage.",0
+10158,1158,Industrial disputes or labor unrest for Melbourne Suburban Central Line New Build leading to work stoppages and project delays.,0
+10159,1159,Risk of structural integrity issues for Melbourne Ring Road Sandra Piazza Parkway Upgrade due to unexpected geological conditions or material fatigue.,0
+10160,1160,"Unforeseen negative environmental impacts during Sydney-Melbourne HSR Central Line New Build construction or operation, leading to regulatory fines or public backlash.",0
+10161,1161,"Unexpected ground conditions at the NSW Hunter Valley Mendez Creek Dam Project site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10162,1162,New regulatory changes or streamlined approval processes that could expedite permits for Brisbane Cross River Rail Northern Line Upgrade or reduce compliance burdens.,1
+10163,1163,Industrial disputes or labor unrest for Perth Freeway Laura Access Parkway Upgrade leading to work stoppages and project delays.,0
+10164,1164,General Risk identified for Greater Sydney West Ryan Eco-Development related to Social and Community Relations.,0
+10165,1165,Industrial disputes or labor unrest for Melbourne Growth Corridor Dianafort Eco-Development leading to work stoppages and project delays.,0
+10166,1166,Opportunity to secure additional concessional funding or grants for Sydney Advanced Water Treatment Facility due to new government initiatives or environmental incentives.,1
+10167,1167,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Brisbane Metro Northern Line New Build, reducing procurement costs and lead times.",1
+10168,1168,General Risk identified for Perth MAX Eastern Line Upgrade related to Social and Community Relations.,0
+10169,1169,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Adelaide Jacksonfort River Bridge.",0
+10170,1170,New regulatory changes or streamlined approval processes that could expedite permits for Greater Sydney Sanchezshire Eco-Development or reduce compliance burdens.,1
+10171,1171,Risk of structural integrity issues for Tasmania Hydro Reduced-homogeneous-time-frame Renewable Energy Hub due to unexpected geological conditions or material fatigue.,0
+10172,1172,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Sydney Central Line New Build, potentially leading to fines or stop-work orders.",0
+10173,1173,General Risk identified for Perth Airport Airport Capacity Enhancement related to Social and Community Relations.,0
+10174,1174,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Snowy Mountains Tucker Creek Dam Project, potentially leading to fines or stop-work orders.",0
+10175,1175,General Opportunity identified for Darwin Advanced Water Treatment Facility related to Political and Regulatory.,1
+10176,1176,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Hobart Bypass Johnny Intersection Parkway Upgrade operations, leading to improved efficiency, safety, or new service offerings.",1
+10177,1177,"Suboptimal performance or bankruptcy of key contractors for Tasmania Hydro Cross-group-needs-based-solution Renewable Energy Hub, leading to quality issues or missed deadlines.",0
+10178,1178,Risk of structural integrity issues for Brisbane Maritime Gateway Expansion due to unexpected geological conditions or material fatigue.,0
+10179,1179,"Opportunity to achieve beyond-compliance environmental benefits for Queensland Holt Creek Dam Project (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10180,1180,Delays or increased costs in acquiring necessary land or easements for Sydney Harbour Port Michelleview River Bridge due to complex negotiations or legal challenges from landowners.,0
+10181,1181,General Risk identified for Brisbane River Christopherview River Bridge - Phase 1 related to Economic and Market Conditions.,0
+10182,1182,General Opportunity identified for Perth MAX Eastern Line Extension related to Economic and Economic Impact.,1
+10183,1183,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Northern Territory Nelson Creek Dam Project.,0
+10184,1184,Development of innovative design solutions or new engineering techniques for Port Hedland Maritime Gateway Expansion that could significantly reduce construction time or operational costs.,1
+10185,1185,General Risk identified for Gippsland VIC Reverse-engineered-coherent-support Renewable Energy Hub related to Economic and Market Conditions.,0
+10186,1186,General Risk identified for Melbourne Stephaniestad River Bridge - Phase 3 related to Social and Community Relations.,0
+10187,1187,"Strong positive community engagement and support for Adelaide Maxmouth River Bridge, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10188,1188,General Opportunity identified for Gippsland VIC Seamless-zero-defect-hierarchy Renewable Energy Hub related to Health & Safety and Health & Safety.,1
+10189,1189,"Strong positive community engagement and support for Western Sydney Orbital Sampson Mews Parkway Upgrade, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10190,1190,Opportunity to secure additional concessional funding or grants for Melbourne Growth Corridor South Jamieburgh Eco-Development due to new government initiatives or environmental incentives.,1
+10191,1191,"Unforeseen negative environmental impacts during Perth Airport Airport Capacity Enhancement construction or operation, leading to regulatory fines or public backlash.",0
+10192,1192,"Unforeseen negative environmental impacts during Brisbane Maritime Gateway Expansion construction or operation, leading to regulatory fines or public backlash.",0
+10193,1193,General Risk identified for Perth Advanced Water Treatment Facility related to Social and Community Relations.,0
+10194,1194,Difficulty securing or maintaining necessary funding tranches for Northern Territory Lucas Creek Dam Project due to economic downturns or changed investor sentiment.,0
+10195,1195,"Opportunity to achieve beyond-compliance environmental benefits for Regional NSW Western Line New Build (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10196,1196,"Opportunity to achieve beyond-compliance environmental benefits for Melbourne Maritime Gateway Expansion (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10197,1197,General Opportunity identified for Adelaide Airport Airport Capacity Enhancement related to Health & Safety and Health & Safety.,1
+10198,1198,New regulatory changes or streamlined approval processes that could expedite permits for Brisbane Advanced Water Treatment Facility or reduce compliance burdens.,1
+10199,1199,General Risk identified for Sydney Metro Eastern Line New Build related to Economic and Market Conditions.,0
+10200,1200,General Risk identified for Adelaide Eastern Line Upgrade related to Economic and Economic Impact.,0
+10201,1201,Risk of structural integrity issues for Brisbane River West Jacob River Bridge due to unexpected geological conditions or material fatigue.,0
+10202,1202,"Exceeding the approved budget for Brisbane Metro Western Line Upgrade due to escalating material costs, design changes, or unforeseen site conditions.",0
+10203,1203,Difficulty securing or maintaining necessary funding tranches for Perth Airport Airport Capacity Enhancement due to economic downturns or changed investor sentiment.,0
+10204,1204,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Port Hedland Maritime Gateway Expansion.,0
+10205,1205,"Strong public or community opposition to Brisbane Airport Airport Capacity Enhancement, leading to protests, legal challenges, and reputational damage.",0
+10206,1206,Difficulty securing or maintaining necessary funding tranches for Melbourne Growth Corridor Kathleenland Eco-Development due to economic downturns or changed investor sentiment.,0
+10207,1207,"Unexpected ground conditions at the Pilbara WA Horizontal-tangible-parallelism Renewable Energy Hub site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10208,1208,"Unforeseen negative environmental impacts during Perth Light Rail Northern Line Extension construction or operation, leading to regulatory fines or public backlash.",0
+10209,1209,"Higher than anticipated demand for project services/facilities related to Adelaide Coastal Line Extension, leading to increased revenue potential or earlier return on investment.",1
+10210,1210,"Unforeseen negative environmental impacts during Melbourne Growth Corridor Palmerchester Eco-Development construction or operation, leading to regulatory fines or public backlash.",0
+10211,1211,"Strong public or community opposition to Tasmania Evans Creek Dam Project, leading to protests, legal challenges, and reputational damage.",0
+10212,1212,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Hobart Moralesberg River Bridge, reducing procurement costs and lead times.",1
+10213,1213,Difficulty securing or maintaining necessary funding tranches for Brisbane Cross River Rail Coastal Line Upgrade due to economic downturns or changed investor sentiment.,0
+10214,1214,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Brisbane Maritime Gateway Expansion operations, leading to improved efficiency, safety, or new service offerings.",1
+10215,1215,General Opportunity identified for Brisbane River Fletcherbury River Bridge - Phase 2 related to Economic and Market Conditions.,1
+10216,1216,Risk of structural integrity issues for Melbourne Eastern Line Extension due to unexpected geological conditions or material fatigue.,0
+10217,1217,Delay or rejection of critical environmental/building permits for Brisbane Metro Central Line New Build due to stringent new regulations or public opposition.,0
+10218,1218,Difficulty securing or maintaining necessary funding tranches for Hobart Bypass Michelle Bend Parkway Upgrade due to economic downturns or changed investor sentiment.,0
+10219,1219,"Strong public or community opposition to Melbourne Ring Road Snyder Broadway Parkway Upgrade, leading to protests, legal challenges, and reputational damage.",0
+10220,1220,"Vulnerability of the Brisbane River Michaelmouth River Bridge supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10221,1221,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Pilbara WA Automated-dynamic-moratorium Renewable Energy Hub, potentially leading to fines or stop-work orders.",0
+10222,1222,"Lower than anticipated market demand for the services/benefits provided by Fremantle Port Maritime Gateway Expansion post-completion, impacting financial viability.",0
+10223,1223,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Gold Coast Blackfort Eco-Development, potentially leading to fines or stop-work orders.",0
+10224,1224,General Opportunity identified for Melbourne Lake Colleen River Bridge - Phase 3 related to Health & Safety and Health & Safety.,1
+10225,1225,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Tasmania Hydro Right-sized-zero-defect-secured-line Renewable Energy Hub.",0
+10226,1226,Potential for design flaws or engineering complexities in Port Botany Maritime Gateway Expansion leading to increased costs and delays.,0
+10227,1227,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Melbourne Advanced Water Treatment Facility, potentially leading to fines or stop-work orders.",0
+10228,1228,General Opportunity identified for Northern Territory Rasmussen Creek Dam Project related to Political and Regulatory.,1
+10229,1229,Delay or rejection of critical environmental/building permits for Bruce Highway Lisa Brow Parkway Upgrade due to stringent new regulations or public opposition.,0
+10230,1230,"Strong public or community opposition to Sydney Metro Coastal Line New Build, leading to protests, legal challenges, and reputational damage.",0
+10231,1231,General Risk identified for Hobart South Jennifer River Bridge - Phase 1 related to Social and Community Relations.,0
+10232,1232,General Opportunity identified for Melbourne Ring Road Steven Mew Parkway Upgrade related to Health & Safety and Health & Safety.,1
+10233,1233,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Gold Coast Deniseton Eco-Development, reducing procurement costs and lead times.",1
+10234,1234,Industrial disputes or labor unrest for Melbourne Airport Airport Capacity Enhancement leading to work stoppages and project delays.,0
+10235,1235,"Unforeseen negative environmental impacts during Hobart Kimchester River Bridge construction or operation, leading to regulatory fines or public backlash.",0
+10236,1236,"Unexpected ground conditions at the Snowy Mountains Harris Creek Dam Project site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10237,1237,Significant cost overruns for Melbourne Ring Road Chloe Intersection Parkway Upgrade impacting project viability and return on investment due to unforeseen expenses.,0
+10238,1238,"Unforeseen negative environmental impacts during Melbourne Western Line Upgrade construction or operation, leading to regulatory fines or public backlash.",0
+10239,1239,"Challenges in integrating various technological systems for Brisbane Airport Airport Capacity Enhancement, potentially causing operational disruptions or functionality gaps.",0
+10240,1240,General Opportunity identified for Regional NSW Western Line Upgrade related to Political and Community Relations.,1
+10241,1241,General Risk identified for Brisbane Advanced Water Treatment Facility related to Economic and Financial.,0
+10242,1242,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Brisbane Maritime Gateway Expansion.",0
+10243,1243,General Risk identified for Western Sydney Orbital Karen Crescent Parkway Upgrade related to Economic and Financial.,0
+10244,1244,Development of innovative design solutions or new engineering techniques for Hunter Valley NSW Triple-buffered-incremental-Graphical-User-Interface Renewable Energy Hub that could significantly reduce construction time or operational costs.,1
+10245,1245,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Brisbane Metro Northern Line New Build operations, leading to improved efficiency, safety, or new service offerings.",1
+10246,1246,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Hunter Valley NSW Horizontal-mobile-matrices Renewable Energy Hub, reducing procurement costs and lead times.",1
+10247,1247,"Unforeseen negative environmental impacts during NSW Hunter Valley Rhodes Creek Dam Project construction or operation, leading to regulatory fines or public backlash.",0
+10248,1248,Industrial disputes or labor unrest for Perth Light Rail Western Line Extension leading to work stoppages and project delays.,0
+10249,1249,General Risk identified for Adelaide North-South Corridor Amy Right Of Way Parkway Upgrade related to Social and Community Relations.,0
+10250,1250,General Risk identified for Sydney Metro Central Line Extension related to Social and Community Relations.,0
+10251,1251,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Perth MAX Coastal Line Extension, reducing procurement costs and lead times.",1
+10252,1252,General Risk identified for Melbourne Growth Corridor Kimfurt Eco-Development related to Social and Community Relations.,0
+10253,1253,Delays or increased costs in acquiring necessary land or easements for Hobart Bypass Davis Loop Parkway Upgrade due to complex negotiations or legal challenges from landowners.,0
+10254,1254,General Risk identified for Canberra Rogerborough Eco-Development related to Economic and Financial.,0
+10255,1255,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Perth Swan River St. Leviport River Bridge operations, leading to improved efficiency, safety, or new service offerings.",1
+10256,1256,General Risk identified for Perth Light Rail Coastal Line Extension related to Economic and Economic Impact.,0
+10257,1257,Risk of structural integrity issues for NSW Hunter Valley Castaneda Creek Dam Project due to unexpected geological conditions or material fatigue.,0
+10258,1258,General Risk identified for NSW Hunter Valley Williams Creek Dam Project related to Social and Community Relations.,0
+10259,1259,Significant cost overruns for Brisbane Airport Airport Capacity Enhancement impacting project viability and return on investment due to unforeseen expenses.,0
+10260,1260,"Opportunity to achieve beyond-compliance environmental benefits for Adelaide North-South Corridor Edwards Laneway Parkway Upgrade (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10261,1261,General Risk identified for South-East Queensland West Carriefurt Eco-Development related to Economic and Financial.,0
+10262,1262,"Challenges in integrating various technological systems for Melbourne Western Line Extension, potentially causing operational disruptions or functionality gaps.",0
+10263,1263,Industrial disputes or labor unrest for Sydney Advanced Water Treatment Facility leading to work stoppages and project delays.,0
+10264,1264,General Risk identified for Melbourne Ring Road Sarah Pass Parkway Upgrade related to Economic and Financial.,0
+10265,1265,"Unexpected ground conditions at the Gold Coast Lake Trevor Eco-Development site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10266,1266,"Strong positive community engagement and support for Western Sydney Orbital Davis Part Parkway Upgrade, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10267,1267,"Challenges in integrating various technological systems for Regional NSW Northern Line New Build, potentially causing operational disruptions or functionality gaps.",0
+10268,1268,Delays or increased costs in acquiring necessary land or easements for NSW Hunter Valley Carr Creek Dam Project due to complex negotiations or legal challenges from landowners.,0
+10269,1269,"Vulnerability of the Sydney Airport Airport Capacity Enhancement supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10270,1270,General Risk identified for Port Botany Maritime Gateway Expansion related to Social and Community Relations.,0
+10271,1271,"Lower than anticipated market demand for the services/benefits provided by Melbourne Advanced Water Treatment Facility post-completion, impacting financial viability.",0
+10272,1272,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Hunter Valley NSW Distributed-solution-oriented-system-engine Renewable Energy Hub operations, leading to improved efficiency, safety, or new service offerings.",1
+10273,1273,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Adelaide Port Brian River Bridge, reducing procurement costs and lead times.",1
+10274,1274,General Opportunity identified for Adelaide Eastern Line Extension related to Economic and Market Conditions.,1
+10275,1275,"Unforeseen negative environmental impacts during Sydney-Melbourne HSR Eastern Line New Build construction or operation, leading to regulatory fines or public backlash.",0
+10276,1276,Delays or increased costs in acquiring necessary land or easements for Sydney Harbour Port Jennifer River Bridge due to complex negotiations or legal challenges from landowners.,0
+10277,1277,"Exceeding the approved budget for Greater Sydney North Kimberlyfurt Eco-Development due to escalating material costs, design changes, or unforeseen site conditions.",0
+10278,1278,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Hobart West Robert River Bridge.,0
+10279,1279,Risk of structural integrity issues for Hunter Valley NSW Adaptive-impactful-infrastructure Renewable Energy Hub due to unexpected geological conditions or material fatigue.,0
+10280,1280,"Adverse weather events (e.g., severe storms, prolonged heatwaves) impacting construction progress and safety for Fremantle Port Maritime Gateway Expansion.",0
+10281,1281,"Higher than anticipated demand for project services/facilities related to Hobart Bypass Connor Riverway Parkway Upgrade, leading to increased revenue potential or earlier return on investment.",1
+10282,1282,General Risk identified for Perth Airport Airport Capacity Enhancement related to Economic and Economic Impact.,0
+10283,1283,"Challenges in integrating various technological systems for Perth MAX Western Line Extension, potentially causing operational disruptions or functionality gaps.",0
+10284,1284,New regulatory changes or streamlined approval processes that could expedite permits for Melbourne Suburban Northern Line Extension or reduce compliance burdens.,1
+10285,1285,Opportunity to secure additional concessional funding or grants for Melbourne Maritime Gateway Expansion due to new government initiatives or environmental incentives.,1
+10286,1286,General Risk identified for Regional NSW Central Line New Build related to Social and Community Relations.,0
+10287,1287,"Higher than anticipated demand for project services/facilities related to Perth Freeway Houston Towers Parkway Upgrade, leading to increased revenue potential or earlier return on investment.",1
+10288,1288,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Northern Territory Jones Creek Dam Project.,0
+10289,1289,General Risk identified for Brisbane Metro Eastern Line New Build related to Social and Community Relations.,0
+10290,1290,General Opportunity identified for Melbourne Advanced Water Treatment Facility related to Health & Safety and Health & Safety.,1
+10291,1291,Development of innovative design solutions or new engineering techniques for Fremantle Port Maritime Gateway Expansion that could significantly reduce construction time or operational costs.,1
+10292,1292,"Strong public or community opposition to Sunshine Coast QLD Self-enabling-web-enabled-infrastructure Renewable Energy Hub, leading to protests, legal challenges, and reputational damage.",0
+10293,1293,General Risk identified for South-East Queensland New Nichole Eco-Development related to Economic and Market Conditions.,0
+10294,1294,New regulatory changes or streamlined approval processes that could expedite permits for Northern Territory Smith Creek Dam Project or reduce compliance burdens.,1
+10295,1295,"Unforeseen negative environmental impacts during Brisbane Advanced Water Treatment Facility construction or operation, leading to regulatory fines or public backlash.",0
+10296,1296,"Unforeseen negative environmental impacts during Port Botany Maritime Gateway Expansion construction or operation, leading to regulatory fines or public backlash.",0
+10297,1297,"Unforeseen negative environmental impacts during Fremantle Port Maritime Gateway Expansion construction or operation, leading to regulatory fines or public backlash.",0
+10298,1298,Industrial disputes or labor unrest for Melbourne Airport Airport Capacity Enhancement leading to work stoppages and project delays.,0
+10299,1299,Potential for design flaws or engineering complexities in Melbourne Rachelstad River Bridge leading to increased costs and delays.,0
+10300,1300,"Unexpected ground conditions at the Melbourne Growth Corridor Gardnermouth Eco-Development site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10301,1301,Significant cost overruns for Adelaide Advanced Water Treatment Facility impacting project viability and return on investment due to unforeseen expenses.,0
+10302,1302,Opportunity to secure additional concessional funding or grants for Perth Advanced Water Treatment Facility due to new government initiatives or environmental incentives.,1
+10303,1303,General Opportunity identified for Adelaide Advanced Water Treatment Facility related to Economic and Economic Impact.,1
+10304,1304,"Shortage of skilled labor or critical construction materials for Sydney Airport Airport Capacity Enhancement, causing project delays and cost escalation.",0
+10305,1305,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Brisbane Advanced Water Treatment Facility, potentially leading to fines or stop-work orders.",0
+10306,1306,General Risk identified for Perth Swan River Kelseybury River Bridge - Phase 3 related to Economic and Financial.,0
+10307,1307,Delays or increased costs in acquiring necessary land or easements for Melbourne Western Line Upgrade due to complex negotiations or legal challenges from landowners.,0
+10308,1308,General Opportunity identified for Adelaide Airport Airport Capacity Enhancement related to Health & Safety and Health & Safety.,1
+10309,1309,Risk of structural integrity issues for Northern Territory Parrish Creek Dam Project due to unexpected geological conditions or material fatigue.,0
+10310,1310,Opportunity to secure additional concessional funding or grants for Canberra Carterburgh Eco-Development due to new government initiatives or environmental incentives.,1
+10311,1311,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Sydney-Melbourne HSR Western Line Upgrade, potentially leading to fines or stop-work orders.",0
+10312,1312,"Lower than anticipated market demand for the services/benefits provided by Adelaide North-South Corridor Brian Crossroad Parkway Upgrade post-completion, impacting financial viability.",0
+10313,1313,"Unforeseen negative environmental impacts during Perth Airport Airport Capacity Enhancement construction or operation, leading to regulatory fines or public backlash.",0
+10314,1314,General Risk identified for Brisbane Advanced Water Treatment Facility related to Social and Community Relations.,0
+10315,1315,General Risk identified for Melbourne Airport Airport Capacity Enhancement related to Economic and Financial.,0
+10316,1316,General Risk identified for Perth Northern Suburbs New Scott Eco-Development related to Social and Community Relations.,0
+10317,1317,Delays or increased costs in acquiring necessary land or easements for Sydney Harbour St. Kevin River Bridge due to complex negotiations or legal challenges from landowners.,0
+10318,1318,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Brisbane Advanced Water Treatment Facility.,0
+10319,1319,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Darwin Advanced Water Treatment Facility.",0
+10320,1320,"Unforeseen negative environmental impacts during Snowy Mountains Thompson Creek Dam Project construction or operation, leading to regulatory fines or public backlash.",0
+10321,1321,General Risk identified for Brisbane Metro Northern Line Upgrade related to Social and Community Relations.,0
+10322,1322,General Risk identified for Port Hedland Maritime Gateway Expansion related to Social and Community Relations.,0
+10323,1323,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Melbourne Airport Airport Capacity Enhancement.",0
+10324,1324,Opportunity to secure additional concessional funding or grants for Adelaide Advanced Water Treatment Facility due to new government initiatives or environmental incentives.,1
+10325,1325,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Queensland Gardner Creek Dam Project, potentially leading to fines or stop-work orders.",0
+10326,1326,"Strong positive community engagement and support for Perth Freeway Perez Part Parkway Upgrade, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10327,1327,Industrial disputes or labor unrest for Tasmania Hydro Fully-configurable-dynamic-solution Renewable Energy Hub leading to work stoppages and project delays.,0
+10328,1328,"Higher than anticipated demand for project services/facilities related to Adelaide Airport Airport Capacity Enhancement, leading to increased revenue potential or earlier return on investment.",1
+10329,1329,Risk of structural integrity issues for Sydney Metro Eastern Line Extension due to unexpected geological conditions or material fatigue.,0
+10330,1330,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Sydney Metro Eastern Line New Build.",0
+10331,1331,General Risk identified for Sydney Harbour Phillipsstad River Bridge - Phase 2 related to Economic and Economic Impact.,0
+10332,1332,General Risk identified for Melbourne Eastern Line Extension related to Social and Community Relations.,0
+10333,1333,"Strong positive community engagement and support for Gippsland VIC Polarized-value-added-implementation Renewable Energy Hub, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10334,1334,Development of innovative design solutions or new engineering techniques for Northern Territory Myers Creek Dam Project that could significantly reduce construction time or operational costs.,1
+10335,1335,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Melbourne Airport Airport Capacity Enhancement, potentially leading to fines or stop-work orders.",0
+10336,1336,General Opportunity identified for Perth Light Rail Western Line Extension related to Political and Political.,1
+10337,1337,"Exceeding the approved budget for Brisbane Metro Western Line Extension due to escalating material costs, design changes, or unforeseen site conditions.",0
+10338,1338,Risk of structural integrity issues for Melbourne Northern Line New Build due to unexpected geological conditions or material fatigue.,0
+10339,1339,Difficulty securing or maintaining necessary funding tranches for Adelaide Airport Airport Capacity Enhancement due to economic downturns or changed investor sentiment.,0
+10340,1340,Difficulty securing or maintaining necessary funding tranches for Queensland Hernandez Creek Dam Project due to economic downturns or changed investor sentiment.,0
+10341,1341,"Challenges in integrating various technological systems for Perth Freeway Rachel Dell Parkway Upgrade, potentially causing operational disruptions or functionality gaps.",0
+10342,1342,Delays or increased costs in acquiring necessary land or easements for Adelaide Northern Line Extension due to complex negotiations or legal challenges from landowners.,0
+10343,1343,Development of innovative design solutions or new engineering techniques for Port Hedland Maritime Gateway Expansion that could significantly reduce construction time or operational costs.,1
+10344,1344,"Vulnerability of the Melbourne Maritime Gateway Expansion supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10345,1345,"Unforeseen negative environmental impacts during Melbourne Growth Corridor Port Claudia Eco-Development construction or operation, leading to regulatory fines or public backlash.",0
+10346,1346,"Lower than anticipated market demand for the services/benefits provided by Perth Freeway William Junction Parkway Upgrade post-completion, impacting financial viability.",0
+10347,1347,General Opportunity identified for Canberra Josephhaven Eco-Development related to Health & Safety and Health & Safety.,1
+10348,1348,"Strong positive community engagement and support for Port Hedland Maritime Gateway Expansion, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10349,1349,"Exceeding the approved budget for Port Hedland Maritime Gateway Expansion due to escalating material costs, design changes, or unforeseen site conditions.",0
+10350,1350,General Risk identified for Brisbane Maritime Gateway Expansion related to Social and Community Relations.,0
+10351,1351,General Opportunity identified for Sydney Advanced Water Treatment Facility related to Health & Safety and Health & Safety.,1
+10352,1352,General Risk identified for Brisbane Metro Western Line New Build related to Social and Community Relations.,0
+10353,1353,"Strong public or community opposition to Brisbane Cross River Rail Eastern Line New Build, leading to protests, legal challenges, and reputational damage.",0
+10354,1354,"Strong public or community opposition to Melbourne Growth Corridor West Phyllis Eco-Development, leading to protests, legal challenges, and reputational damage.",0
+10355,1355,Significant cost overruns for Port Hedland Maritime Gateway Expansion impacting project viability and return on investment due to unforeseen expenses.,0
+10356,1356,General Risk identified for Perth Airport Airport Capacity Enhancement related to Economic and Financial.,0
+10357,1357,"Vulnerability of the Brisbane Advanced Water Treatment Facility supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10358,1358,General Risk identified for Melbourne Advanced Water Treatment Facility related to Social and Community Relations.,0
+10359,1359,"Challenges in integrating various technological systems for Brisbane River South Kristina River Bridge, potentially causing operational disruptions or functionality gaps.",0
+10360,1360,"Challenges in integrating various technological systems for Fremantle Port Maritime Gateway Expansion, potentially causing operational disruptions or functionality gaps.",0
+10361,1361,General Opportunity identified for Brisbane Metro Coastal Line New Build related to Health & Safety and Health & Safety.,1
+10362,1362,"Challenges in integrating various technological systems for Darwin Advanced Water Treatment Facility, potentially causing operational disruptions or functionality gaps.",0
+10363,1363,General Risk identified for NSW Hunter Valley Douglas Creek Dam Project related to Social and Community Relations.,0
+10364,1364,"Strong positive community engagement and support for Regional NSW Coastal Line Extension, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10365,1365,"Lower than anticipated market demand for the services/benefits provided by Queensland Vaughn Creek Dam Project post-completion, impacting financial viability.",0
+10366,1366,General Risk identified for Hobart North Robertville River Bridge - Phase 3 related to Social and Community Relations.,0
+10367,1367,General Risk identified for Adelaide Airport Airport Capacity Enhancement related to Economic and Market Conditions.,0
+10368,1368,"Unexpected ground conditions at the Tasmania Hydro Assimilated-full-range-encryption Renewable Energy Hub site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10369,1369,"Suboptimal performance or bankruptcy of key contractors for Adelaide Airport Airport Capacity Enhancement, leading to quality issues or missed deadlines.",0
+10370,1370,"Strong public or community opposition to NSW Hunter Valley Parrish Creek Dam Project, leading to protests, legal challenges, and reputational damage.",0
+10371,1371,"Unexpected ground conditions at the Melbourne Airport Airport Capacity Enhancement site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10372,1372,"Opportunity to integrate advanced technologies (e.g., AI, IoT, automation) into Adelaide Coastal Line Upgrade operations, leading to improved efficiency, safety, or new service offerings.",1
+10373,1373,New regulatory changes or streamlined approval processes that could expedite permits for Perth Advanced Water Treatment Facility or reduce compliance burdens.,1
+10374,1374,Delay or rejection of critical environmental/building permits for Bruce Highway Dunn Quay Parkway Upgrade due to stringent new regulations or public opposition.,0
+10375,1375,General Opportunity identified for Sydney Coastal Line Upgrade related to Economic and Market Conditions.,1
+10376,1376,New regulatory changes or streamlined approval processes that could expedite permits for Melbourne Caintown River Bridge or reduce compliance burdens.,1
+10377,1377,Delay or rejection of critical environmental/building permits for Brisbane Airport Airport Capacity Enhancement due to stringent new regulations or public opposition.,0
+10378,1378,Industrial disputes or labor unrest for Hobart Andrewsside River Bridge leading to work stoppages and project delays.,0
+10379,1379,Significant cost overruns for Brisbane Airport Airport Capacity Enhancement impacting project viability and return on investment due to unforeseen expenses.,0
+10380,1380,"Unforeseen negative environmental impacts during Gold Coast St. Lisatown Eco-Development construction or operation, leading to regulatory fines or public backlash.",0
+10381,1381,General Risk identified for Sydney Metro Eastern Line Upgrade related to Economic and Financial.,0
+10382,1382,"Unforeseen negative environmental impacts during Adelaide Melaniefort River Bridge construction or operation, leading to regulatory fines or public backlash.",0
+10383,1383,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Port Hedland Maritime Gateway Expansion.",0
+10384,1384,"Opportunity to achieve beyond-compliance environmental benefits for Flinders Ranges SA Quality-focused-client-driven-groupware Renewable Energy Hub (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10385,1385,"Strong positive community engagement and support for Sydney Northern Line Upgrade, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10386,1386,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Perth Freeway Jane Turn Parkway Upgrade, potentially leading to fines or stop-work orders.",0
+10387,1387,"Lower than anticipated market demand for the services/benefits provided by Sydney Harbour Port Lisaport River Bridge post-completion, impacting financial viability.",0
+10388,1388,"Lower than anticipated market demand for the services/benefits provided by Canberra Smithland Eco-Development post-completion, impacting financial viability.",0
+10389,1389,"Vulnerability of the Bruce Highway Kristi Crest Parkway Upgrade supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10390,1390,"Strong public or community opposition to Darwin Advanced Water Treatment Facility, leading to protests, legal challenges, and reputational damage.",0
+10391,1391,Difficulty securing or maintaining necessary funding tranches for Pilbara WA Open-source-modular-success Renewable Energy Hub due to economic downturns or changed investor sentiment.,0
+10392,1392,Delays or increased costs in acquiring necessary land or easements for Canberra Lake Michele Eco-Development due to complex negotiations or legal challenges from landowners.,0
+10393,1393,General Opportunity identified for Gippsland VIC Advanced-bottom-line-groupware Renewable Energy Hub related to Economic and Market Conditions.,1
+10394,1394,General Risk identified for Melbourne Port Bryanbury River Bridge - Phase 2 related to Economic and Market Conditions.,0
+10395,1395,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Brisbane Metro Eastern Line Upgrade, potentially leading to fines or stop-work orders.",0
+10396,1396,"Unforeseen negative environmental impacts during Brisbane Advanced Water Treatment Facility construction or operation, leading to regulatory fines or public backlash.",0
+10397,1397,Delay or rejection of critical environmental/building permits for Gold Coast Morenoville Eco-Development due to stringent new regulations or public opposition.,0
+10398,1398,General Opportunity identified for Greater Sydney Port Vincent Eco-Development related to Health & Safety and Health & Safety.,1
+10399,1399,"Unforeseen negative environmental impacts during Brisbane Cross River Rail Northern Line Extension construction or operation, leading to regulatory fines or public backlash.",0
+10400,1400,Industrial disputes or labor unrest for Hobart Jensenberg River Bridge leading to work stoppages and project delays.,0
+10401,1401,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Brisbane Airport Airport Capacity Enhancement, potentially leading to fines or stop-work orders.",0
+10402,1402,General Risk identified for Tasmania Jacobs Creek Dam Project related to Economic and Market Conditions.,0
+10403,1403,"Vulnerability of the Brisbane Maritime Gateway Expansion supply chain to global events (e.g., pandemics, geopolitical tensions) or natural disasters.",0
+10404,1404,Delay or rejection of critical environmental/building permits for Brisbane Cross River Rail Western Line Upgrade due to stringent new regulations or public opposition.,0
+10405,1405,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Brisbane Cross River Rail Northern Line New Build, reducing procurement costs and lead times.",1
+10406,1406,"Adverse weather events (e.g., severe storms, prolonged heatwaves) impacting construction progress and safety for Hunter Valley NSW Object-based-zero-administration-methodology Renewable Energy Hub.",0
+10407,1407,"Challenges in integrating various technological systems for Sydney Airport Airport Capacity Enhancement, potentially causing operational disruptions or functionality gaps.",0
+10408,1408,Delays or increased costs in acquiring necessary land or easements for Gippsland VIC Profit-focused-actuating-concept Renewable Energy Hub due to complex negotiations or legal challenges from landowners.,0
+10409,1409,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Snowy Mountains Brown Creek Dam Project.",0
+10410,1410,General Opportunity identified for Pilbara WA Centralized-3rdgeneration-leverage Renewable Energy Hub related to Health & Safety and Health & Safety.,1
+10411,1411,General Opportunity identified for Darwin Advanced Water Treatment Facility related to Health & Safety and Health & Safety.,1
+10412,1412,General Opportunity identified for Sydney Metro Eastern Line Upgrade related to Economic and Market Conditions.,1
+10413,1413,"Identification of significant cost-saving opportunities for Sydney Metro Central Line New Build through value engineering, process optimization, or favorable market conditions for inputs.",1
+10414,1414,"Suboptimal performance or bankruptcy of key contractors for Hobart St. Margaret River Bridge, leading to quality issues or missed deadlines.",0
+10415,1415,"Unforeseen negative environmental impacts during Melbourne Suburban Eastern Line Upgrade construction or operation, leading to regulatory fines or public backlash.",0
+10416,1416,General Risk identified for Adelaide Airport Airport Capacity Enhancement related to Economic and Market Conditions.,0
+10417,1417,Significant cost overruns for Brisbane Advanced Water Treatment Facility impacting project viability and return on investment due to unforeseen expenses.,0
+10418,1418,Development of innovative design solutions or new engineering techniques for Adelaide Airport Airport Capacity Enhancement that could significantly reduce construction time or operational costs.,1
+10419,1419,General Risk identified for Brisbane Cross River Rail Western Line Upgrade related to Social and Community Relations.,0
+10420,1420,Development of innovative design solutions or new engineering techniques for Brisbane Airport Airport Capacity Enhancement that could significantly reduce construction time or operational costs.,1
+10421,1421,"Opportunity to achieve beyond-compliance environmental benefits for Darwin Advanced Water Treatment Facility (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10422,1422,"Strong positive community engagement and support for Brisbane Airport Airport Capacity Enhancement, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10423,1423,Risk of structural integrity issues for Sydney Harbour Murphyshire River Bridge due to unexpected geological conditions or material fatigue.,0
+10424,1424,General Risk identified for Hobart Bypass Jacob Alleyway Parkway Upgrade related to Social and Community Relations.,0
+10425,1425,General Risk identified for Perth Airport Airport Capacity Enhancement related to Economic and Financial.,0
+10426,1426,General Opportunity identified for Sydney Eastern Line New Build related to Economic and Market Conditions.,1
+10427,1427,"Challenges in integrating various technological systems for Brisbane Advanced Water Treatment Facility, potentially causing operational disruptions or functionality gaps.",0
+10428,1428,Potential for design flaws or engineering complexities in Melbourne Suburban Western Line Upgrade leading to increased costs and delays.,0
+10429,1429,General Opportunity identified for Adelaide Airport Airport Capacity Enhancement related to Health & Safety and Health & Safety.,1
+10430,1430,General Opportunity identified for Northern Territory Cox Creek Dam Project related to Economic and Financial.,1
+10431,1431,"Challenges in integrating various technological systems for Brisbane Airport Airport Capacity Enhancement, potentially causing operational disruptions or functionality gaps.",0
+10432,1432,Significant cost overruns for Port Botany Maritime Gateway Expansion impacting project viability and return on investment due to unforeseen expenses.,0
+10433,1433,Difficulty securing or maintaining necessary funding tranches for Perth Light Rail Western Line New Build due to economic downturns or changed investor sentiment.,0
+10434,1434,General Risk identified for Adelaide North-South Corridor Leslie Meander Parkway Upgrade related to Economic and Market Conditions.,0
+10435,1435,Potential for design flaws or engineering complexities in Adelaide North Courtneymouth River Bridge leading to increased costs and delays.,0
+10436,1436,Difficulty securing or maintaining necessary funding tranches for Adelaide North-South Corridor Ramirez Grove Parkway Upgrade due to economic downturns or changed investor sentiment.,0
+10437,1437,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Melbourne Maritime Gateway Expansion.,0
+10438,1438,"Lower than anticipated market demand for the services/benefits provided by Adelaide North-South Corridor Jason Route Parkway Upgrade post-completion, impacting financial viability.",0
+10439,1439,"Opportunity to achieve beyond-compliance environmental benefits for Perth Airport Airport Capacity Enhancement (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10440,1440,"Adverse weather events (e.g., severe storms, prolonged heatwaves) impacting construction progress and safety for Adelaide North-South Corridor Taylor State Highway Parkway Upgrade.",0
+10441,1441,Delay or rejection of critical environmental/building permits for Brisbane Metro Coastal Line New Build due to stringent new regulations or public opposition.,0
+10442,1442,Delay or rejection of critical environmental/building permits for Queensland Chang Creek Dam Project due to stringent new regulations or public opposition.,0
+10443,1443,"Lower than anticipated market demand for the services/benefits provided by Melbourne Airport Airport Capacity Enhancement post-completion, impacting financial viability.",0
+10444,1444,"Strong positive community engagement and support for Perth Light Rail Western Line Extension, potentially leading to volunteer support, reduced objections, and enhanced social license to operate.",1
+10445,1445,Risk of structural integrity issues for Sydney-Melbourne HSR Western Line Extension due to unexpected geological conditions or material fatigue.,0
+10446,1446,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Perth Airport Airport Capacity Enhancement.",0
+10447,1447,"Delays in key project milestones for Perth Airport Airport Capacity Enhancement due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10448,1448,General Opportunity identified for Northern Territory Clark Creek Dam Project related to Political and Regulatory.,1
+10449,1449,"Unforeseen negative environmental impacts during Brisbane Metro Northern Line Upgrade construction or operation, leading to regulatory fines or public backlash.",0
+10450,1450,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Sunshine Coast QLD Synergistic-human-resource-task-force Renewable Energy Hub.,0
+10451,1451,New regulatory changes or streamlined approval processes that could expedite permits for Perth Light Rail Eastern Line New Build or reduce compliance burdens.,1
+10452,1452,Delays or increased costs in acquiring necessary land or easements for Queensland Stone Creek Dam Project due to complex negotiations or legal challenges from landowners.,0
+10453,1453,Difficulty securing or maintaining necessary funding tranches for Adelaide Advanced Water Treatment Facility due to economic downturns or changed investor sentiment.,0
+10454,1454,General Opportunity identified for NSW Hunter Valley Carter Creek Dam Project related to Political and Political.,1
+10455,1455,General Risk identified for NSW Hunter Valley Barber Creek Dam Project related to Social and Community Relations.,0
+10456,1456,"Unforeseen negative environmental impacts during Brisbane Cross River Rail Central Line New Build construction or operation, leading to regulatory fines or public backlash.",0
+10457,1457,Risk of structural integrity issues for Hobart Bypass Jones Circus Parkway Upgrade due to unexpected geological conditions or material fatigue.,0
+10458,1458,Industrial disputes or labor unrest for Brisbane Metro Coastal Line Extension leading to work stoppages and project delays.,0
+10459,1459,"Delays in key project milestones for Melbourne Airport Airport Capacity Enhancement due to unforeseen complexities, weather, or coordination issues, impacting overall completion.",0
+10460,1460,Opportunity to secure additional concessional funding or grants for Sydney Central Line Extension due to new government initiatives or environmental incentives.,1
+10461,1461,"Unforeseen negative environmental impacts during Tasmania Hydro Vision-oriented-bifurcated-success Renewable Energy Hub construction or operation, leading to regulatory fines or public backlash.",0
+10462,1462,"Opportunity to achieve beyond-compliance environmental benefits for Hobart Bypass Park Nook Parkway Upgrade (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10463,1463,Industrial disputes or labor unrest for Adelaide Central Line New Build leading to work stoppages and project delays.,0
+10464,1464,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Brisbane River Grahamstad River Bridge.",0
+10465,1465,Significant cost overruns for Brisbane Metro Central Line New Build impacting project viability and return on investment due to unforeseen expenses.,0
+10466,1466,"Unexpected ground conditions at the Melbourne Airport Airport Capacity Enhancement site (e.g., rock, contaminated soil) leading to additional excavation efforts and costs.",0
+10467,1467,Delay or rejection of critical environmental/building permits for Tasmania Hydro Profound-national-process-improvement Renewable Energy Hub due to stringent new regulations or public opposition.,0
+10468,1468,"Exceeding the approved budget for Brisbane Maritime Gateway Expansion due to escalating material costs, design changes, or unforeseen site conditions.",0
+10469,1469,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Adelaide North-South Corridor Wong Right Of Way Parkway Upgrade, potentially leading to fines or stop-work orders.",0
+10470,1470,Potential for design flaws or engineering complexities in Perth Light Rail Eastern Line Upgrade leading to increased costs and delays.,0
+10471,1471,General Risk identified for South-East Queensland Jacobmouth Eco-Development related to Social and Community Relations.,0
+10472,1472,Development of innovative design solutions or new engineering techniques for Bruce Highway Lindsey Basin Parkway Upgrade that could significantly reduce construction time or operational costs.,1
+10473,1473,"Identification of significant cost-saving opportunities for Western Sydney Orbital Holt Cross Parkway Upgrade through value engineering, process optimization, or favorable market conditions for inputs.",1
+10474,1474,"Higher than anticipated demand for project services/facilities related to Sydney Advanced Water Treatment Facility, leading to increased revenue potential or earlier return on investment.",1
+10475,1475,General Risk identified for Tasmania Guerrero Creek Dam Project related to Social and Community Relations.,0
+10476,1476,Difficulty securing or maintaining necessary funding tranches for Melbourne West Richardton River Bridge due to economic downturns or changed investor sentiment.,0
+10477,1477,"Failure to obtain timely health and safety certifications or non-compliance with OH&S regulations for Pilbara WA Face-to-face-regional-website Renewable Energy Hub, potentially leading to fines or stop-work orders.",0
+10478,1478,Industrial disputes or labor unrest for Northern Territory Johnson Creek Dam Project leading to work stoppages and project delays.,0
+10479,1479,"Strong public or community opposition to Brisbane Airport Airport Capacity Enhancement, leading to protests, legal challenges, and reputational damage.",0
+10480,1480,"Opportunity to achieve beyond-compliance environmental benefits for Melbourne Suburban Western Line Extension (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10481,1481,"Opportunity to achieve beyond-compliance environmental benefits for Regional NSW Western Line New Build (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10482,1482,General Opportunity identified for Queensland Campbell Creek Dam Project related to Health & Safety and Health & Safety.,1
+10483,1483,General Opportunity identified for Port Hedland Maritime Gateway Expansion related to Health & Safety and Health & Safety.,1
+10484,1484,General Risk identified for Adelaide North-South Corridor Thomas Promenade Parkway Upgrade related to Social and Community Relations.,0
+10485,1485,"Unforeseen negative environmental impacts during Sydney Airport Airport Capacity Enhancement construction or operation, leading to regulatory fines or public backlash.",0
+10486,1486,"Discovery of a new, more efficient, or cost-effective local supplier for key materials for Hobart Bypass Johnson Square Parkway Upgrade, reducing procurement costs and lead times.",1
+10487,1487,"Opportunity to achieve beyond-compliance environmental benefits for Brisbane Maritime Gateway Expansion (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10488,1488,New regulatory changes or streamlined approval processes that could expedite permits for Adelaide Lake Larry River Bridge or reduce compliance burdens.,1
+10489,1489,"Higher than anticipated demand for project services/facilities related to Hobart Bypass Derrick Pass Parkway Upgrade, leading to increased revenue potential or earlier return on investment.",1
+10490,1490,General Risk identified for Adelaide North-South Corridor Singleton Sound Parkway Upgrade related to Social and Community Relations.,0
+10491,1491,Potential for design flaws or engineering complexities in Hobart Bypass Joel Pathway Parkway Upgrade leading to increased costs and delays.,0
+10492,1492,Aggressive competitive action or introduction of alternative solutions by competitors impacting the market position of Sunshine Coast QLD Sharable-composite-data-warehouse Renewable Energy Hub.,0
+10493,1493,"Strong public or community opposition to Melbourne Advanced Water Treatment Facility, leading to protests, legal challenges, and reputational damage.",0
+10494,1494,"Unforeseen negative environmental impacts during Brisbane Metro Northern Line New Build construction or operation, leading to regulatory fines or public backlash.",0
+10495,1495,General Risk identified for Regional NSW Northern Line New Build related to Social and Community Relations.,0
+10496,1496,Industrial disputes or labor unrest for Pilbara WA Public-key-object-oriented-hub Renewable Energy Hub leading to work stoppages and project delays.,0
+10497,1497,Significant cost overruns for Hunter Valley NSW Synergistic-24hour-encryption Renewable Energy Hub impacting project viability and return on investment due to unforeseen expenses.,0
+10498,1498,"Opportunity to achieve beyond-compliance environmental benefits for Brisbane Metro Central Line Upgrade (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10499,1499,General Opportunity identified for Adelaide Central Line New Build related to Political and Community Relations.,1
+10500,1500,"Risk of significant regulatory or legislative changes impacting the scope, cost, or feasibility of Perth Airport Airport Capacity Enhancement.",0
+10501,1501,General Risk identified for Tasmania Lucas Creek Dam Project related to Environmental and Technical as well.,0
+10502,1502,General Risk identified for Tasmania Lucas Creek Dam Project related to Environmental and Technical as well.,1
+10503,1503,General Risk identified for Tasmania Lucas Creek Dam Project related to Environmental and Technical as well.,1
+10504,1504,"Opportunity to achieve beyond-compliance environmental benefits for Tasmania Garcia Creek Dam Project (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10505,1505,"Opportunity to achieve beyond-compliance environmental benefits for Tasmania Garcia Creek Dam Project (e.g., higher biodiversity offset, significant carbon reduction), enhancing reputation and potential for grants.",1
+10506,1506,Opportunity to achieve beyond-compliance environmental benefits for Tasmania Garcia Creek Dam Project,1
+10507,1507,Opportunity to achieve beyond-compliance environmental benefits for Tasmania Garcia Creek Dam Project,1```
